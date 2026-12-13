@@ -1,0 +1,78 @@
+product_id,product_name,category,price,stock
+30,Ultra Socks,Clothing,636.48,292
+28,Classic Hoodie,Clothing,1186.51,207
+55,Basic Comic,Books ,429.03,415
+51,  Mini Cookbook  ,Books ,108.52 USD,465
+72,Classic Gloves,Sports,816.33,209
+24,Lite Shoes,Clothing ,432.33,31
+54,Max Biography,Books,710.63,129
+2,Max Phone,Electronics,Rs. 734,161
+71,Plus Gloves,Sports,721.01,260
+54,Max Biography,Books,710.63,129
+53,Classic Biography,Books,437.09,105
+66,Classic Yoga Mat,  Sports  ,"1,217.11",70
+14,Plus Charger,ELECTRONICS,734.92,-7
+37, Classic Table,  Home  ,478.4,415
+58,Basic Textbook,Books ,1103.28,10
+69,Plus Helmet,Sports,758.24,48
+31,Classic Scarf,Clothing,302.81 USD,243
+59,Ultra Atlas,Books,885.9 USD,173
+22,Lite Jacket,Clothing,441.2,176
+11,Max Speaker,  Electronics  ,178.75,357
+42,Plus Pillow,HOME,Rs. 1361,24
+36,Classic Chair,Home,310.74,236
+19,  Lite Jeans  ,Clothing,1376.44,448
+45,Plus Clock,Home,567.42,222
+12,Plus Speaker,Electronics,144.94,348
+1,Basic Phone,Electronics,280.06,406
+46,Pro Clock, Home,Rs. 65,348
+57,lite textbook,books,1334.01,368
+29,Plus Socks,Clothing,158.73,187
+15,Basic Smart Watch,electronics,,70
+33,Max Lamp,Home,557.58,122
+26,Pro Cap,Clothing ,689.83,25
+10,Pro Camera,Electronics,1282.63,-12
+56,Plus Comic,Books,1226.84,186
+18,Mini T-Shirt,Clothing,750.65,43
+65,Plus Yoga Mat,Sports,639.92,213
+56,Plus Comic,Books,1226.84,186
+9,Ultra Camera,Electronics,283.14,149
+69,Plus Helmet,Sports,758.24,48
+27,Ultra Hoodie,  Clothing  ,426.34,430
+70,Lite Helmet,sports,911.57,208
+13,Classic Charger,Electronics,969.44,out of stock
+17,Classic T-Shirt,  Clothing  ,"1,489.31",434
+3,Basic Laptop,Electronics,"1,395.88",240
+49,Classic Novel,books,1056.61,185
+20, Plus Jeans,Clothing,423.5,26
+67,lite dumbbell, Sports,0,466
+7,Plus Tablet,Electronics,Rs. 897,163
+47,Max Vase,Home,1404.57,483
+61,classic football,sports,899.42,459
+25,Ultra Cap,CLOTHING,1032.22,97
+6,Plus Headphones,Electronics ,1288.83,out of stock
+63,Lite Racket, Sports,1236.8 USD,88
+34,Lite Lamp ,Home,Rs. 248,204
+60,Pro Atlas,Books,1095.8,356
+62,Plus Football,sports,791.85,out of stock
+68,Basic Dumbbell,Sports,1420.58,379
+52,Pro Cookbook,Books,1005.79,465
+11,Max Speaker,  Electronics  ,178.75,357
+43,Plus Curtain,Home,1333.23,178
+5,Max Headphones,Electronics,13.69,66
+39,Plus Mug,Home,1329.57,327
+4,Max Laptop,Electronics,243.82,410
+40,Mini Mug,Home,Rs. 254,243
+38,Max Table,home,453.24,-18
+21,Mini Jacket,clothing,1396.14,422
+32,Ultra Scarf,Clothing,565.51,329
+64,Basic Racket,Sports,,378
+48,mini vase,Home,1171.6,490
+50,Lite Novel,Books,505.19,300
+35,Lite Chair,Home,Rs. 644,444
+8,Mini Tablet,Electronics,,294
+44,Mini Curtain,Home,1478.26,316
+23,Pro Shoes,Clothing,1317.27,268
+20, Plus Jeans,Clothing,423.5,26
+16,Mini Smart Watch, Electronics,1337.56,265
+41,Max Pillow,  Home  ,196.77,334

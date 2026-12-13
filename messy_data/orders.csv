@@ -1,0 +1,3061 @@
+order_id,customer_id,order_date,status,payment_method
+2706,451.0,2024-06-28,Cancelled,Cash on Delivery
+1877,871.0,2025/02/20,Delivered,PayPal
+1640,678.0,2023-07-23,Delivered,cash on delivery
+1545,409.0,2023-04-10,Returned,Cash on Delivery
+143,772.0,August 16 2026,Returned,Bank Transfer
+991,112.0,2026-11-26,Shipped,Credit Card
+2293,69.0,2023-08-23,Returned,Card
+817,191.0,2024-04-08,shiped,PayPal
+2280,896.0,2024-11-11,Cancelled,Cash on Delivery
+2521,119.0,2023-10-12,SHIPPED,Cash on Delivery
+787,132.0,22/09/2025,Cancelled,Cash on Delivery
+766,726.0,2025-03-24,delivered,bank transfer
+1093,449.0,2023-09-29,Returned,Cash on Delivery
+858,667.0,2025-04-20,Cancelled,paypal
+2750,742.0,2026-06-25,Delivered,Credit Card
+153,493.0,September 13 2026,Cancelled,Bank Transfer
+1172,162.0,2025-08-05,Returned,Bank Transfer
+159,734.0,2026/02/08, Pending,Cash on Delivery
+2021,73.0,2025-02-25,Returned,Card
+682,173.0,2025-02-09,delivered,Cash on Delivery
+2428,351.0,"Nov 13, 2023",Delivered,PayPal
+1258,397.0,2026-09-20,Delivered,
+2734,657.0,2022-04-16,Pending,Credit Card
+2390,640.0,2024-03-17,Pending,Cash on Delivery
+339,,2025-04-25,Returned,Bank Transfer
+69,825.0,May 15 2026,Pending,paypal
+108,388.0,30.12.22,shiped,paypal
+2285,174.0,2025-03-31,delivered,credit card
+785,659.0,2026-07-04,Shipped,Cash on Delivery
+2585,531.0,2022-12-31,SHIPPED,Credit Card
+1776,966.0,2023-06-21,Returned,Cash on Delivery
+2036,983.0,2024-10-03,Shipped,credit card
+1819,848.0,2022-11-01,Delivered,Bank Transfer
+1802,138.0,2022-02-23,delivered,PayPal
+1191,969.0,2023-02-26,Cancelled ,PayPal
+172,819.0,07-21-2025,Cancelled,CC
+1081,474.0,2023-05-10,Shipped,cash on delivery
+1550,996.0,2026-03-31,Delivred,
+734,576.0,2024-12-02,Pending,cash on delivery
+1256,290.0,2023-01-07,Returned,bank transfer
+2910,944.0,2026-01-04,SHIPPED,paypal
+862,595.0,2022-11-24,Cancelled,Credit Card
+2445,641.0,2023-02-22,shiped,Credit Card
+550,327.0,2024-01-20,Returned,PayPal
+1517,626.0,2022-05-30,Cancelled,Card
+935,56.0,2026-02-08,Pending,null
+1538,852.0,22.12.22,Delivred,Cash on Delivery
+2158,886.0,"Jan 18, 2025",canceled,cash on delivery
+2090,873.0,2025-04-10,canceled,Bank Transfer
+1395,499.0,2023-06-11,delivered,Credit Card
+2058,658.0,2025-12-15,Shipped,PayPal
+1742,265.0,2024-12-22,shiped,PayPal
+291,543.0,2022-10-09, Pending,Cash on Delivery
+516,555.0,2024/08/21,Cancelled,Credit Card
+2345,552.0,2026-05-29,canceled,credit card
+809,735.0,"Feb 16, 2023",Returned,Cash on Delivery
+2844,850.0,2022-12-17,Delivered,Bank Transfer
+271,1759.0,2023-06-13,Cancelled,COD
+1659,847.0,2026-07-25,Returned,Bank Transfer
+1490,357.0,2026-10-12,Shipped,Bank Transfer
+1182,539.0,08.07.24,Returned,Cash on Delivery
+2845,878.0,2025-06-30,Cancelled ,Bank Transfer
+144,83.0,07-28-2022,Cancelled,PayPal
+656,527.0,14.01.24,Delivered,Credit Card
+1423,830.0,02-14-2026,Returned,Cash on Delivery
+2943,905.0,2022-09-12,Delivered,bank transfer
+1651,263.0,2024-10-02,Delivered,Bank Transfer
+313,129.0,2026-06-21,Pending,PayPal
+1865,4.0,08-02-2023,Delivered,COD
+1158,143.0,"Jan 27, 2023",Shipped,Bank Transfer
+2878,908.0,2026-08-29,shiped,COD
+1117,102.0,2025/03/01,Shipped,COD
+1232,76.0,2023-07-21,Returned,COD
+231,49.0,2026-10-22,Returned,COD
+2064,633.0,2024-10-20,Delivred,PayPal
+2633,782.0,2024-07-12,Pending,PayPal
+2801,735.0,16/02/2026,Pending,Bank Transfer
+2686,68.0,2025-03-14,Returned,Bank Transfer
+1554,747.0,2023-05-26,Delivered,cash on delivery
+2886,585.0,2023-02-06,canceled,credit card
+2381,15.0,2025-02-20,Returned,Card
+1357,285.0,2023-04-04,Cancelled,Bank Transfer
+2720,919.0,2023-06-01,Returned,Credit Card
+102,360.0,01-09-2025,Pending,Cash on Delivery
+369,,2024-01-10,Delivered,Bank Transfer
+552,397.0,2025-12-25,Pending,PayPal
+1455,894.0,2022-08-27,Pending,PayPal
+1446,267.0,2024/06/10,Returned,Bank Transfer
+1255,597.0,2023-02-07,Delivered,Cash on Delivery
+2928,452.0,"Nov 14, 2026",Cancelled,Bank Transfer
+2213,858.0,2024-07-10,Delivered,Bank Transfer
+2053,326.0,2024-02-17,Cancelled,Cash on Delivery
+692,42.0,"Oct 18, 2022",canceled,PayPal
+577,141.0,2023-05-23,delivered,PayPal
+628,229.0,2025-06-06,Cancelled,PayPal
+2850,834.0,2026-04-27,Delivered,credit card
+1452,973.0,2024-07-12,Returned,PayPal
+2525,1.0,2024-12-20,Returned,Cash on Delivery
+2229,,"Sep 28, 2026",Cancelled ,PayPal
+558,960.0,"Dec 12, 2022",Cancelled ,CC
+2264,360.0,2024-07-23,Pending,Credit Card
+2506,505.0,06/03/2023,Cancelled,PayPal
+2451,698.0,2023-08-21,Delivred,paypal
+1747,898.0,16/12/2024,Pending,Credit Card
+2893,19.0,2025-11-11,Returned,cash on delivery
+80,418.0,2022-07-12,Pending,Cash on Delivery
+1262,229.0,2022-08-04,Pending,Bank Transfer
+2226,520.0,2023-05-28,Shipped,Bank Transfer
+867,344.0,2025-09-05,Cancelled,COD
+1012,449.0,2023-05-24,Shipped,Bank Transfer
+2694,933.0,01.04.23,Pending,CC
+1273,497.0,2024-05-27,Pending,Cash on Delivery
+1694,125.0,24.05.26,Delivered,Bank Transfer
+111,568.0,12/02/2022,Pending,Card
+2077,677.0,2022-06-12,Shipped,PayPal
+1438,65.0,2023-12-25,Pending,Cash on Delivery
+348,494.0,07.02.22,Cancelled,Card
+2165,660.0,2024/01/18,SHIPPED,PayPal
+2007,988.0,2022-09-14,Delivered,Credit Card
+356,161.0,14.11.22,SHIPPED,credit card
+2452,167.0,February 04 2022,Returned,CC
+1165,624.0,29.04.25,Cancelled,Cash on Delivery
+457,844.0,2023-09-20,Shipped,COD
+2177,915.0,2023-05-09,Shipped,cash on delivery
+2785,612.0,2025-03-19,Shipped,credit card
+314,590.0,2023-05-12,Pending,Bank Transfer
+2498,116.0,2022-07-01,Delivered,CC
+1707,1814.0,2023-07-04,Cancelled,Bank Transfer
+745,930.0,2026-08-18,Returned,Credit Card
+2762,,2024-07-13,Cancelled,COD
+1551,596.0,2023-01-31,Delivered,Credit Card
+2043,,2024-03-15,Cancelled,Bank Transfer
+1401,233.0,2023-01-24,Returned,PayPal
+2798,487.0,2025/08/16,Returned,Bank Transfer
+19,894.0,2023-02-11,Pending,Bank Transfer
+1238,214.0,2025-08-26,Returned,Bank Transfer
+2901,837.0,2022-04-06,Delivred,Credit Card
+55,910.0,2025-01-30,shiped,Credit Card
+1482,776.0,2024-06-24,Delivered,CC
+473,64.0,2024-02-07,Cancelled,Credit Card
+1348,590.0,14.02.26, Pending,Card
+538,686.0,2022-12-15,Delivered,Cash on Delivery
+63,958.0,2025-05-25,Cancelled,Cash on Delivery
+2372,153.0,2026-10-22,Pending,credit card
+337,513.0,06.01.25,Cancelled,Credit Card
+1240,236.0,2025-12-15,Cancelled,bank transfer
+489,148.0,12-08-2024,Pending,bank transfer
+1711,874.0,2024-10-13,Shipped,Credit Card
+2173,757.0,04-03-2024,Pending,cash on delivery
+64,511.0,2024-06-18,shiped,Bank Transfer
+2344,617.0,2023/07/20,Cancelled,Credit Card
+987,703.0,2022-04-27,Shipped,PayPal
+1917,382.0,2024-05-19,Shipped,Cash on Delivery
+1994,869.0,2022-12-28,Returned,credit card
+219,19.0,2025-10-12,Cancelled,PayPal
+1931,211.0,2024-02-13,Shipped,Bank Transfer
+1873,251.0,2024-10-08,Delivered,
+1197,544.0,February 19 2025,Returned,PayPal
+2760,418.0,2022-12-15,Returned,PayPal
+930,864.0,2026-07-17,Cancelled ,Card
+2815,342.0,2022-07-27,Returned,Bank Transfer
+99,810.0,2023-07-04,Pending,-
+1421,271.0,2024-03-15,Cancelled,PayPal
+16,781.0,2024-03-11,Cancelled,Bank Transfer
+1638,446.0,2024-10-13,Pending,Bank Transfer
+1057,759.0,September 18 2022,Delivered,Credit Card
+1124,8.0,27.01.26,Pending,PayPal
+2789,660.0,2025-12-04,Pending,cash on delivery
+2754,47.0,2023-04-14,Shipped,Credit Card
+1783,337.0,2023-08-22,Pending,Credit Card
+28,983.0,01/10/2023,Delivred,Cash on Delivery
+856,620.0,March 17 2022,Cancelled ,-
+1862,13.0,2025-05-10,Shipped,Credit Card
+557,27.0,06/05/2026,Cancelled ,Cash on Delivery
+1615,35.0,2023-06-18,Delivered,PayPal
+957,318.0,2022-05-20,Delivered,PayPal
+528,176.0,2024-12-07,Pending,PayPal
+2305,807.0,2025-07-23,Cancelled ,Credit Card
+1530,566.0,2024-03-12,Delivered,COD
+333,1898.0,2022-01-02,Pending,cash on delivery
+650,357.0,2026-03-04,Pending,COD
+908,101.0,25/11/2024,Returned,Cash on Delivery
+2558,172.0,31.10.23,Returned,Bank Transfer
+1388,938.0,2026-07-18,Shipped,paypal
+1265,771.0,03.05.23,Delivred,Bank Transfer
+1792,736.0,2022-11-11,canceled,COD
+2455,493.0,13.03.23,Pending,PayPal
+2567,468.0,2023-01-24,Cancelled,COD
+586,273.0,18/04/2023,Delivered,PayPal
+237,642.0,2023-10-23,delivered,Cash on Delivery
+266,349.0,2022/01/01,Returned,Bank Transfer
+241,19.0,2022-10-23,Returned,paypal
+1835,12.0,2025-08-19,Pending,Cash on Delivery
+1007,717.0,04-26-2024, Pending,Bank Transfer
+2254,936.0,"Sep 07, 2024",Pending,
+1096,580.0,2022-10-27,Delivred,Cash on Delivery
+2577,963.0,05-21-2024,Pending,COD
+1633,660.0,2025-02-21,Delivered,Bank Transfer
+962,861.0,2024-05-16,Cancelled,PayPal
+2964,852.0,2025-10-13,Shipped,PayPal
+955,716.0,2026-11-27,Shipped,Cash on Delivery
+2741,19.0,2022-02-25,Cancelled,Card
+1458,925.0,2026-05-28,Returned,Bank Transfer
+123,768.0,2022-12-31,Returned,PayPal
+828,472.0,"Feb 24, 2025",Shipped,Bank Transfer
+2723,916.0,"Nov 07, 2026",Cancelled,Cash on Delivery
+1448,419.0,2023-02-11,Shipped,Bank Transfer
+1358,13.0,2022-05-19, Pending,Cash on Delivery
+700,510.0,2023-02-27,Pending,CC
+2278,782.0,July 08 2024,Delivered,Cash on Delivery
+2101,927.0,2024-02-05,Cancelled ,Bank Transfer
+2902,198.0,2026-10-25,Delivered,Cash on Delivery
+2122,745.0,12/10/2025,Cancelled,Cash on Delivery
+2873,50.0,05.10.26,delivered,Bank Transfer
+1209,597.0,2022-03-30,Cancelled,null
+684,598.0,2024-11-06,Delivered,Cash on Delivery
+100,287.0,2026/09/10,Cancelled,Credit Card
+2317,466.0,2024-02-21,Cancelled,Cash on Delivery
+1420,77.0,2025-11-05,shiped,Credit Card
+2679,451.0,2024-11-15,Shipped,Bank Transfer
+2459,746.0,2025-01-30,Shipped,bank transfer
+2532,386.0,October 01 2022,Cancelled,Cash on Delivery
+2199,748.0,2026-12-04,Cancelled ,Bank Transfer
+2118,882.0,2025-11-21,Shipped,PayPal
+1496,459.0,2024-10-16,Delivered,Bank Transfer
+260,,2022-03-08,Returned,Cash on Delivery
+2992,791.0,2023-11-04,shiped,bank transfer
+2944,532.0,2026-01-14,Pending,PayPal
+1902,930.0,2023-09-05,Delivered,CC
+2625,339.0,2023-04-01,Cancelled ,N/A
+2046,558.0,2022-04-19,Delivered,Bank Transfer
+1675,718.0,10-07-2026,canceled,Credit Card
+905,447.0,2024-10-27,Returned,credit card
+1882,372.0,07-18-2026,SHIPPED,COD
+1733,208.0,2022-03-01,Returned,paypal
+113,438.0,2025-05-24,Pending,Bank Transfer
+158,354.0,31/12/2022,Pending,Credit Card
+2810,854.0,2023-03-12,Delivered,Bank Transfer
+1816,115.0,2022/04/14,Delivred,Bank Transfer
+1735,556.0,2024-08-08,Delivered,Bank Transfer
+967,475.0,2022-06-15, Pending,Card
+2363,508.0,2023-08-11,Delivred,Cash on Delivery
+685,810.0,2025-09-19,Returned,Credit Card
+464,322.0,2025-11-24,Shipped,COD
+2478,301.0,2023-06-24,Cancelled ,bank transfer
+476,76.0,2023-02-01,Returned,Credit Card
+468,,2024-03-01,Shipped,PayPal
+2433,686.0,2025-07-27,Shipped,Bank Transfer
+2974,177.0,2022-06-08,Cancelled,credit card
+1506,497.0,2022/10/04,Cancelled,COD
+620,852.0,30/04/2025,Cancelled,Credit Card
+1831,703.0,2026-06-06,canceled,Bank Transfer
+2243,137.0,2023-02-14,Cancelled ,Bank Transfer
+2398,712.0,2024-11-07,Delivred,Bank Transfer
+2755,186.0,2024-05-28,Delivered,Bank Transfer
+2614,580.0,August 21 2025,Cancelled,Cash on Delivery
+281,295.0,17/05/2026,Returned,PayPal
+1115,,2026-10-30,Cancelled ,CC
+242,858.0,2024-05-28,Pending,Credit Card
+1544,179.0,2024-02-24,Delivred,Cash on Delivery
+1576,19.0,January 05 2024,Pending,cash on delivery
+1521,327.0,2025-09-23,Delivered,PayPal
+887,735.0,2023-09-07,Cancelled,CC
+1066,501.0,2025-08-10,Cancelled,Bank Transfer
+2245,668.0,25.10.26,SHIPPED,Bank Transfer
+500,116.0,January 12 2026,Delivered,Cash on Delivery
+600,951.0,December 30 2025,shiped,cash on delivery
+857,71.0,2025-11-05,Delivered,Cash on Delivery
+708,312.0,2022/11/01,delivered,paypal
+2373,46.0,2023-06-28,canceled,Bank Transfer
+2829,828.0,2024-06-30,SHIPPED,credit card
+2763,350.0,2025-04-22,Returned,PayPal
+1437,512.0,2025-11-20, Pending,bank transfer
+1568,277.0,2027-01-22,Pending,bank transfer
+827,807.0,2025-04-11,Cancelled,PayPal
+2039,374.0,2022-02-13,Cancelled ,PayPal
+2384,497.0,2022-01-28,Delivered,
+1428,595.0,2022/03/20,Cancelled,Bank Transfer
+1288,591.0,2024/01/11,Pending,Cash on Delivery
+205,740.0,2026-05-26,Delivered,Bank Transfer
+1752,302.0,2024-03-01,Returned,Bank Transfer
+1143,421.0,"May 19, 2023",Shipped,COD
+2149,696.0,04-07-2026,Pending,CC
+1360,382.0,14/08/2022,Pending,
+2463,366.0,23/08/2022,Cancelled,Bank Transfer
+1137,537.0,2024-08-29,Shipped,Cash on Delivery
+132,432.0,2026-01-02,Shipped,Bank Transfer
+1066,501.0,2025-08-10,Cancelled,Bank Transfer
+495,109.0,2026-02-18,delivered,bank transfer
+2884,941.0,2022-05-26,Returned,Card
+1313,121.0,09/03/2023,Cancelled,cash on delivery
+85,629.0,06/11/2023,Returned,Cash on Delivery
+395,130.0,2026/10/12,Cancelled,Credit Card
+1518,769.0,2024-04-17,Delivered,PayPal
+2669,962.0,2022-05-04,Shipped,credit card
+46,110.0,2024-04-15,Cancelled,Bank Transfer
+2315,139.0,22.04.24,Cancelled,PayPal
+2255,599.0,2024-11-10,Delivred,PayPal
+2820,717.0,2026/11/03,Cancelled,cash on delivery
+2990,641.0,2023-09-10,Shipped,Bank Transfer
+77,489.0,2025-04-06,SHIPPED,Cash on Delivery
+2906,554.0,2024-08-04,Cancelled ,bank transfer
+94,937.0,2025-02-25,Delivered,Cash on Delivery
+1128,,13/09/2023,Pending,Bank Transfer
+1795,682.0,04.09.23,Returned,Credit Card
+138,316.0,"Dec 20, 2023",Shipped,Cash on Delivery
+832,541.0,"Sep 08, 2025",Shipped,Card
+2313,861.0,01-26-2023,Delivered,Bank Transfer
+1778,573.0,2022/12/22,Delivred,Cash on Delivery
+2364,478.0,2025-05-08,Cancelled,PayPal
+835,562.0,2024-04-03,Returned,Bank Transfer
+2790,524.0,2026-06-12,Cancelled,paypal
+96,957.0,28.02.22,Pending,Cash on Delivery
+261,956.0,2022-01-10,Shipped,PayPal
+585,242.0,18.06.24,Pending,Bank Transfer
+2852,841.0,2025-11-08,Delivered,Cash on Delivery
+2920,27.0,2026-04-02,Pending,Card
+2420,2.0,September 13 2026,shiped,PayPal
+1929,924.0,November 29 2024,Pending,Credit Card
+1963,,2024-06-02,Delivered,Cash on Delivery
+2050,342.0,2024-05-06,Delivered,N/A
+512,875.0,2023-08-01,Returned,cash on delivery
+2856,8.0,02.01.26,Cancelled,PayPal
+1557,412.0,28/09/2023,Cancelled,Credit Card
+2764,337.0,"Nov 02, 2024",Returned,Cash on Delivery
+1872,135.0,2022-08-07,shiped,PayPal
+73,591.0,2026-03-10,Returned,bank transfer
+228,790.0,2025-04-13,SHIPPED,Bank Transfer
+644,97.0,2024-02-06,Pending,Credit Card
+1501,647.0,2024-11-01,Shipped,Credit Card
+632,223.0,2022-09-23,Shipped,Cash on Delivery
+548,909.0,2022-06-05,Pending,Cash on Delivery
+759,287.0,2022-03-08,SHIPPED,Cash on Delivery
+581,505.0,2024/12/10,Shipped,PayPal
+1856,778.0,"Jun 11, 2026",Shipped,Bank Transfer
+869,363.0,26.09.26,Cancelled ,Bank Transfer
+2552,228.0,"May 26, 2024",canceled,Cash on Delivery
+342,742.0,28.02.22,Returned,PayPal
+130,199.0,2023-03-18,canceled,paypal
+2874,147.0,2024/03/24,Returned,Bank Transfer
+378,652.0,2024-11-28,Cancelled,bank transfer
+1383,868.0,2024-08-24,Returned,Bank Transfer
+791,879.0,2022-11-18,canceled,Bank Transfer
+1515,445.0,2023-11-19,Returned,PayPal
+1261,392.0,2022-12-08,Pending,PayPal
+2141,810.0,2025-02-21,Cancelled,Cash on Delivery
+222,258.0,2025-04-29,Pending,Bank Transfer
+2870,665.0,2023-11-25,Pending,Credit Card
+799,957.0,"Feb 02, 2024",Delivered,paypal
+2571,65.0,2022-09-28,Cancelled,Credit Card
+2520,500.0,2022-09-29,Pending,CC
+1715,337.0,2023-03-06, Pending,
+2858,317.0,2026/09/26,Delivered,Bank Transfer
+1858,135.0,2025/11/08,delivered,Bank Transfer
+134,321.0,2024-11-09,Returned,Bank Transfer
+1636,552.0,2023-09-20,Cancelled,Credit Card
+2169,256.0,2025-08-16,Cancelled,Cash on Delivery
+995,824.0,January 11 2026,Pending,Cash on Delivery
+2724,99.0,02/01/2025,shiped,PayPal
+2835,610.0,2025-06-08,Cancelled,Bank Transfer
+1842,321.0,2023-11-26,Pending,Credit Card
+5,445.0,2025-05-20,shiped,paypal
+1032,262.0,2026-09-03,Pending,Bank Transfer
+2449,891.0,2025-01-14,Cancelled,Cash on Delivery
+2575,752.0,2023-02-06,shiped,Bank Transfer
+70,616.0,25.12.24,Delivered,Bank Transfer
+2787,867.0,2024-11-16,Cancelled,CC
+2368,277.0,2024-12-09,SHIPPED,paypal
+1177,640.0,2023-06-06,Returned,credit card
+1249,917.0,2022-03-08,Delivered,Bank Transfer
+945,488.0,30.01.24,Delivered,CC
+2134,339.0,2024-01-08,Shipped,Credit Card
+2713,895.0,2022-02-25,Cancelled,Cash on Delivery
+596,674.0,April 24 2022,Delivered,Cash on Delivery
+220,371.0,2022-07-20,canceled,PayPal
+1236,79.0,2023-05-02,Pending,bank transfer
+1023,373.0,2024-09-17,SHIPPED,paypal
+49,78.0,2024-06-25,Delivered,PayPal
+1528,34.0,2026-11-10,Delivered,null
+254,144.0,2024-05-17,Cancelled ,PayPal
+2106,545.0,2024-06-19,canceled,Card
+1597,460.0,2023-09-10,Shipped,Cash on Delivery
+1904,869.0,2024-04-11,shiped,Cash on Delivery
+1920,272.0,24.04.23,Shipped,paypal
+83,171.0,2022-08-22,delivered,Bank Transfer
+733,557.0,April 20 2023,Shipped,PayPal
+2804,15.0,2026-04-06,Delivered,-
+61,248.0,January 18 2024,Returned,Cash on Delivery
+24,,2022-12-25,shiped,COD
+2475,105.0,April 12 2026,Delivered,Cash on Delivery
+1416,973.0,2022-08-24, Pending,bank transfer
+774,958.0,2022-01-19,Delivered,Credit Card
+789,295.0,2023-03-22,Cancelled,Cash on Delivery
+1643,332.0,"Mar 08, 2024",Pending,PayPal
+1269,331.0,2024-05-08,Delivered,PayPal
+1607,498.0,2025-08-28,Returned,credit card
+808,56.0,2026-05-22,Returned,paypal
+2573,1576.0,2026-03-17,Delivred,Cash on Delivery
+2959,144.0,2023-04-21,Pending,bank transfer
+2931,89.0,September 11 2024, Pending,Bank Transfer
+1661,366.0,2025-10-16,Returned,Bank Transfer
+1522,12.0,17/05/2024,Shipped,PayPal
+2335,864.0,2024-09-17,Shipped,bank transfer
+1322,275.0,2026-08-27,Shipped,paypal
+1125,238.0,01-10-2026,Cancelled,Bank Transfer
+825,191.0,April 09 2023,Pending,COD
+1889,109.0,09/05/2025, Pending,paypal
+503,674.0,2024-01-14,Returned,cash on delivery
+1984,665.0,"Aug 31, 2024",Returned,credit card
+1163,865.0,2024-05-16,Shipped,PayPal
+2657,852.0,2024-05-18,Returned,Bank Transfer
+1294,917.0,05/06/2022,Returned,Credit Card
+2533,492.0,15.09.26,SHIPPED,CC
+2715,774.0,2023-04-03,Shipped,PayPal
+782,845.0,2024-05-16, Pending,Card
+2616,131.0,"Feb 20, 2026",Shipped,PayPal
+318,861.0,2023-09-09,Cancelled ,PayPal
+530,337.0,May 12 2023,canceled,Bank Transfer
+959,535.0,2023-07-14,Pending,Bank Transfer
+1756,631.0,2023-02-20,Cancelled,cash on delivery
+2622,803.0,2025-01-07,Delivred,COD
+104,326.0,2025-06-16,Shipped,CC
+1797,679.0,2025-02-27,Cancelled,credit card
+637,992.0,2024-01-08,Delivered,CC
+2421,618.0,2022-09-15,Cancelled,Credit Card
+612,427.0,08.09.23,Delivered,Cash on Delivery
+1276,208.0,2023-07-06,Cancelled,credit card
+1565,436.0,25/08/2023,Returned,credit card
+756,863.0,2026-02-20,Pending,Cash on Delivery
+2440,29.0,2024-10-09,Cancelled,PayPal
+1400,110.0,03/12/2024, Pending,Bank Transfer
+2868,505.0,"Jun 25, 2026",Cancelled,PayPal
+2221,591.0,2024-09-28,Delivered,Bank Transfer
+481,172.0,2025-03-27,Cancelled,PayPal
+1112,119.0,2025-07-06,Delivered,CC
+2995,232.0,2024-04-05,Delivered,Bank Transfer
+2486,689.0,03/01/2024, Pending,bank transfer
+2301,934.0,2023-02-24,Shipped,Credit Card
+1999,834.0,2026-09-21,Shipped,cash on delivery
+185,655.0,March 01 2025,Cancelled,paypal
+522,888.0,April 21 2023,Cancelled ,Cash on Delivery
+2056,816.0,2022-06-07,canceled,Cash on Delivery
+2848,87.0,2025-03-04,Pending,Cash on Delivery
+1353,46.0,2024-06-11,Pending,
+1203,761.0,October 28 2024,Delivered,Credit Card
+1798,652.0,2023-10-29,Cancelled ,Cash on Delivery
+2320,629.0,2025-06-13,Shipped,Credit Card
+1573,850.0,2025-05-31,Delivered,COD
+506,325.0,22/06/2024,delivered,PayPal
+103,333.0,11-02-2025,Delivered,
+469,332.0,28.11.23, Pending,Bank Transfer
+2049,922.0,2026-10-09,Cancelled,PayPal
+2133,376.0,2022-06-01,Returned,
+1098,746.0,2024-08-15,Pending,Bank Transfer
+2332,314.0,2023-03-10,Pending,Bank Transfer
+1869,48.0,2024-08-18,Cancelled,PayPal
+811,685.0,2022-03-15,Returned,Credit Card
+131,387.0,11/01/2026,Shipped,cash on delivery
+717,400.0,2025-05-22,Shipped,Credit Card
+2537,580.0,03.11.24,Delivered,Credit Card
+2412,181.0,"Aug 24, 2023",Cancelled,Cash on Delivery
+1425,765.0,2024-10-19,Pending,Bank Transfer
+2023,4.0,2022-11-17,Returned,Bank Transfer
+1843,559.0,2024-01-13,SHIPPED,Credit Card
+1942,793.0,11-23-2024,SHIPPED,Bank Transfer
+1333,395.0,2024-09-04,SHIPPED,Credit Card
+521,136.0,07.05.23,Delivred,PayPal
+647,573.0,2026-01-23,canceled,PayPal
+402,74.0,2024-12-22,SHIPPED,Bank Transfer
+1755,102.0,05-04-2026,Shipped,Cash on Delivery
+572,79.0,2024-11-29,Cancelled ,PayPal
+264,685.0,2026-09-22,Delivered,CC
+2502,52.0,"Oct 18, 2022",Shipped,Credit Card
+837,,10-02-2026,Returned,Credit Card
+2892,400.0,2022-07-14,Delivered,N/A
+141,351.0,15.02.23,Delivered,Credit Card
+1477,968.0,2023-11-15,Shipped,bank transfer
+1960,44.0,2024-04-06,Pending,Cash on Delivery
+1781,695.0,02-15-2024,Shipped,cash on delivery
+328,833.0,29/06/2022,Returned,credit card
+2379,622.0,2023/12/15,Cancelled,Bank Transfer
+847,280.0,12/02/2026,Cancelled,Credit Card
+1668,722.0,2026-05-26,Cancelled,PayPal
+274,480.0,2025-09-01,Shipped,Bank Transfer
+2535,516.0,2025-09-11,Pending,PayPal
+1226,528.0,2022-01-21,Delivered,PayPal
+524,166.0,2024-07-24,delivered,Credit Card
+2160,962.0,2022/12/28,Cancelled,null
+2456,54.0,2025-11-18,Returned,Cash on Delivery
+2181,108.0,2024-11-08,Delivered,paypal
+2439,457.0,"Mar 17, 2025",Shipped,Cash on Delivery
+1486,120.0,January 29 2022,Delivered,PayPal
+477,162.0,2024-02-13,shiped,Credit Card
+2252,305.0,22/08/2024,Cancelled,credit card
+660,399.0,2022-06-29,Pending,Bank Transfer
+535,273.0,2023-12-12,Pending,PayPal
+2497,888.0,2026-01-16,canceled,Bank Transfer
+2162,947.0,"Apr 23, 2025",Delivered,Cash on Delivery
+1591,213.0,March 02 2022,shiped,paypal
+2847,839.0,2023-01-12,Pending,Credit Card
+1847,334.0,2026-01-15,Returned,cash on delivery
+432,969.0,11-20-2025,Delivered,PayPal
+1761,,22/10/2026,Pending,PayPal
+762,2.0,2024-03-02,Delivered,Credit Card
+1657,179.0,09-08-2023,delivered,Bank Transfer
+2319,,2024-09-23,SHIPPED,Credit Card
+965,23.0,2024-12-16,Delivered,COD
+1710,1720.0,2022-05-07,Cancelled,paypal
+2663,405.0,2024/06/11,Cancelled,Bank Transfer
+1268,235.0,2026-04-17,Pending,Cash on Delivery
+1940,227.0,2025-01-11,shiped,Cash on Delivery
+1406,780.0,2026-06-01,Delivered,PayPal
+2791,644.0,2024-05-20,Shipped,PayPal
+1930,688.0,2023-08-06,canceled,Bank Transfer
+2667,552.0,2026-10-19,SHIPPED,Bank Transfer
+1254,955.0,2025-07-29,Cancelled ,credit card
+2297,,August 27 2022,Delivered,Cash on Delivery
+2749,765.0,November 14 2023,Delivred,PayPal
+1634,490.0,2025-07-31,Returned,Cash on Delivery
+1212,657.0,2025-03-08,Cancelled,PayPal
+2593,789.0,"May 27, 2024",Shipped,Credit Card
+2013,854.0,January 25 2025,canceled,Cash on Delivery
+1460,30.0,"Oct 25, 2023",Cancelled,cash on delivery
+1299,281.0,2023-03-10,Pending,Credit Card
+2994,203.0,2022-06-29,Pending,PayPal
+329,843.0,December 09 2023,Cancelled ,PayPal
+112,649.0,2024-12-07,Cancelled,Credit Card
+1037,465.0,2024-09-16,Delivered,Bank Transfer
+2116,373.0,12-15-2023,Delivered,Cash on Delivery
+149,324.0,2024-09-12,Shipped,credit card
+2241,541.0,15/08/2025,Shipped,Credit Card
+376,618.0,2023-11-12,SHIPPED,Bank Transfer
+531,752.0,10/12/2022,Delivred,Bank Transfer
+1625,444.0,2024-09-12,Cancelled,Credit Card
+2531,201.0,01/05/2026,Delivered,Bank Transfer
+1303,830.0,2025-02-26,Pending,Cash on Delivery
+2234,164.0,2022-09-23,Shipped,Cash on Delivery
+269,53.0,25.03.25,Pending,Bank Transfer
+2099,571.0,2022-02-16,Delivred,CC
+2002,15.0,2024-12-30,Cancelled,Cash on Delivery
+2744,808.0,2025-06-07, Pending,Cash on Delivery
+1160,62.0,2022-06-13,Shipped,Bank Transfer
+2066,570.0,06-27-2023,Shipped,Card
+364,390.0,"Jul 16, 2025",Returned,
+2900,312.0,2023-11-26, Pending,-
+672,71.0,2023-08-26,canceled,cash on delivery
+34,,2026-04-16,Delivered,Cash on Delivery
+2042,860.0,2023/06/26,Shipped,COD
+1405,730.0,2025-08-14,Cancelled,Credit Card
+653,722.0,2022/12/15,Returned,credit card
+279,353.0,2023-01-26,Shipped,Credit Card
+1888,370.0,2025-10-15,Pending,Credit Card
+1631,95.0,2023/06/30,Returned,Credit Card
+363,241.0,07/09/2023,Delivered,Credit Card
+763,901.0,2024-01-10,Returned,Cash on Delivery
+2557,358.0,2022-11-28,shiped,Cash on Delivery
+2925,750.0,2025-05-29,Delivred,Bank Transfer
+2740,864.0,2025-12-14,shiped,Bank Transfer
+730,661.0,2022-09-05,Returned,Cash on Delivery
+1231,513.0,2026-06-26,canceled,Credit Card
+2220,822.0,26/10/2024,Cancelled,bank transfer
+2926,431.0,2025-06-06,Returned,Cash on Delivery
+777,530.0,2023-12-21,Pending,Credit Card
+386,629.0,30.08.26,canceled,Bank Transfer
+1013,107.0,2022-09-13,shiped,Cash on Delivery
+1135,157.0,2027-12-31,Pending,Cash on Delivery
+2424,635.0,2024-09-22,Shipped,PayPal
+2044,809.0,19/05/2024,shiped,Cash on Delivery
+2111,274.0,22.10.24,Returned,Cash on Delivery
+2115,343.0,13.10.26,Shipped,Bank Transfer
+2485,464.0,2023-07-06,Cancelled,Cash on Delivery
+604,121.0,12-28-2025,Returned,Credit Card
+737,948.0,2026-08-07,Pending,paypal
+1349,303.0,2025-11-27,Delivered,Cash on Delivery
+693,466.0,2025-08-25,Shipped,PayPal
+735,30.0,2026-03-15,shiped,PayPal
+587,589.0,2024/03/29,Returned,bank transfer
+1945,80.0,"Feb 23, 2025",Shipped,paypal
+1866,520.0,"Feb 17, 2025",shiped,Credit Card
+527,726.0,June 13 2022,Returned,CC
+2989,613.0,2022-09-09,Pending,Cash on Delivery
+2117,664.0,2022-06-06,Cancelled,Credit Card
+2127,248.0,2023-09-21,Pending,Cash on Delivery
+1765,793.0,2022-11-20,Cancelled,Credit Card
+2011,24.0,August 13 2025,Returned,Bank Transfer
+1377,702.0,2023-12-12,Shipped,Card
+1976,673.0,2023-02-18,shiped,Bank Transfer
+287,847.0,"Jun 06, 2022",Cancelled,Card
+1004,53.0,2026-04-21,Pending,Credit Card
+268,799.0,2024-01-08,Cancelled,Credit Card
+2178,881.0,2023/07/19,Cancelled,Bank Transfer
+1497,933.0,April 02 2023,Cancelled,Cash on Delivery
+2843,5.0,07-02-2022,Returned,Cash on Delivery
+1564,299.0,2024-06-12,Shipped,Card
+1855,796.0,2025-09-11,Cancelled,PayPal
+2289,1667.0,29.10.25,Delivered,Cash on Delivery
+1464,831.0,16.01.23,Returned,Bank Transfer
+2987,145.0,05/03/2023, Pending,COD
+2602,621.0,2026-04-05,Delivered,Credit Card
+1318,530.0,2024-10-23,Returned,
+1773,946.0,2026-02-01,SHIPPED,Bank Transfer
+2462,781.0,2022-11-04,Returned,Bank Transfer
+1495,170.0,2022-08-02,Cancelled,paypal
+1812,56.0,2023-09-01,Delivered,Bank Transfer
+2052,359.0,2026-09-17,Cancelled,CC
+740,854.0,2022-07-02, Pending,Card
+210,183.0,2025-10-10,Returned,Bank Transfer
+1600,1619.0,2023-12-31,Shipped,Credit Card
+2325,62.0,2022-02-16,Cancelled,Bank Transfer
+2717,154.0,2025-11-29,Delivered,PayPal
+640,502.0,2025-01-09,Cancelled,cash on delivery
+664,896.0,2023-05-30,delivered,credit card
+2370,376.0,2023-09-29,canceled,Credit Card
+2382,484.0,March 14 2024,Cancelled,Bank Transfer
+564,90.0,05/05/2023,shiped,credit card
+1230,69.0,"Oct 24, 2026",Returned,paypal
+200,308.0,05-28-2022,Shipped,Bank Transfer
+1736,4.0,2025-09-14,Cancelled,Bank Transfer
+15,481.0,2026-02-13,Pending,Credit Card
+209,694.0,09-05-2023,Delivered,PayPal
+2157,502.0,05-18-2026,Returned,Bank Transfer
+2958,263.0,2023-09-27,shiped,Card
+1399,783.0,2024-07-12,Cancelled,Credit Card
+2523,354.0,2024-09-04,Shipped,paypal
+1326,603.0,2022-03-23,Returned,Bank Transfer
+736,744.0,2026-06-05,Delivered,PayPal
+840,959.0,2024-07-30,shiped,cash on delivery
+597,800.0,2025-03-20,Delivered,Credit Card
+1162,293.0,13/09/2026,Shipped,Cash on Delivery
+582,365.0,2026-11-18,canceled,Credit Card
+1785,653.0,"Sep 13, 2025",Returned,Cash on Delivery
+622,861.0,2025-12-17,Shipped,cash on delivery
+1396,894.0,2022-01-04,Delivred,Cash on Delivery
+120,394.0,2023-08-23,Shipped,CC
+2217,369.0,2024-08-24,Pending,PayPal
+2668,878.0,2025-09-14,Delivered,CC
+1146,893.0,"Oct 29, 2022",Returned,paypal
+295,725.0,"May 22, 2024",Returned,CC
+830,262.0,"Dec 29, 2023",delivered,credit card
+2761,124.0,2025-12-15,Pending,COD
+2045,863.0,2024-11-04,Cancelled,Cash on Delivery
+1471,312.0,2026-02-20,Delivred,Bank Transfer
+2091,276.0,12-21-2023,Shipped,PayPal
+973,574.0,2022-10-06,Delivred,bank transfer
+9,668.0,"Nov 09, 2027",Shipped,Bank Transfer
+311,696.0,2024-08-13,Delivred,CC
+2416,809.0,2026-04-18,Cancelled,Bank Transfer
+2191,8.0,2023-10-22,Pending,Cash on Delivery
+478,164.0,2024/05/05,SHIPPED,Bank Transfer
+1793,361.0,20.05.25,Cancelled,Bank Transfer
+1860,542.0,15.01.26,canceled,-
+1934,412.0,24.04.24,Cancelled ,Credit Card
+505,455.0,2023-11-09,Shipped,cash on delivery
+1073,684.0,August 13 2023,Cancelled ,-
+355,278.0,2024-03-04,Pending,paypal
+1520,496.0,01-31-2022,Returned,CC
+38,634.0,2022-06-01, Pending,cash on delivery
+1768,930.0,2023-05-18,Cancelled,Bank Transfer
+2568,271.0,2024-07-28,Shipped,Credit Card
+800,872.0,2025/04/16,Delivered,credit card
+910,966.0,09-04-2026,SHIPPED,PayPal
+1774,286.0,May 06 2026,Returned,PayPal
+1305,881.0,2023-12-27,Returned,Card
+1709,553.0,2023-08-12,Cancelled ,Cash on Delivery
+2224,903.0,June 02 2024,Delivered,
+915,834.0,2025-05-10,Pending,Cash on Delivery
+1582,846.0,"Mar 06, 2023",Cancelled,credit card
+1105,690.0,24.11.22,canceled,-
+1991,819.0,2023-09-13,Delivered,Bank Transfer
+2427,415.0,2024-10-15,shiped,Cash on Delivery
+2956,2.0,2026-10-27,Returned,credit card
+1630,286.0,2025-12-29,Cancelled,PayPal
+788,57.0,2026-11-26,Delivered,PayPal
+2137,913.0,2026-01-23,Delivered,Credit Card
+2400,416.0,2023-01-12,Returned,PayPal
+419,980.0,2026-03-02,Shipped,Cash on Delivery
+1724,376.0,2024-04-22,shiped,Credit Card
+1167,791.0,10-01-2026,Cancelled,Cash on Delivery
+1655,492.0,2022-12-31,Shipped,PayPal
+2549,285.0,03-20-2026,Shipped,PayPal
+2828,37.0,25/10/2023,shiped,COD
+2561,917.0,2023-04-01,Cancelled,Cash on Delivery
+2129,785.0,2023-01-02,Pending,Card
+2627,579.0,2023/08/20,delivered,Credit Card
+659,706.0,2023-04-24,Pending,
+1627,315.0,"Jul 24, 2022",Returned,PayPal
+1647,902.0,2022-05-04,Shipped,Bank Transfer
+1147,657.0,2026-04-17,Pending,bank transfer
+203,768.0,2025/11/27,canceled,PayPal
+2731,393.0,2025-02-20,Shipped,Credit Card
+2374,34.0,2023-02-26,Shipped,Cash on Delivery
+1266,893.0,2023-06-30,Cancelled,Bank Transfer
+2342,565.0,2026-11-06,Cancelled,Credit Card
+2681,836.0,10-06-2022, Pending,Bank Transfer
+648,481.0,2022-11-09,Shipped,Bank Transfer
+370,304.0,27/10/2024, Pending,PayPal
+195,115.0,2024-06-21,Delivered,Credit Card
+1005,422.0,2027-02-04,canceled,Bank Transfer
+502,118.0,2024/02/11,Cancelled,Bank Transfer
+2073,256.0,2024-07-23,Shipped,PayPal
+1744,188.0,2022-05-24,Cancelled ,Bank Transfer
+2716,391.0,20/06/2025,Returned,Bank Transfer
+2623,435.0,12/02/2023,Shipped,paypal
+2655,559.0,2024-05-01,Cancelled,Cash on Delivery
+1696,377.0,2024-06-13,Cancelled,Bank Transfer
+2747,982.0,"Feb 08, 2025",Returned,Cash on Delivery
+1161,782.0,2025-05-23,Pending,credit card
+298,586.0,September 02 2022,Shipped,bank transfer
+1347,407.0,2024-08-10,Cancelled,CC
+1476,799.0,2022-08-07,Delivered,Cash on Delivery
+1626,708.0,04-14-2023,Delivred,Credit Card
+2863,533.0,2025-08-23,Cancelled,COD
+2756,395.0,2025-01-28,Returned,PayPal
+1345,710.0,July 30 2024,Delivered,Cash on Delivery
+2930,632.0,01-14-2024,Cancelled,Cash on Delivery
+2598,829.0,2025-08-01, Pending,Bank Transfer
+233,23.0,2026-04-22,delivered,Cash on Delivery
+2477,840.0,2026-12-05,Pending,Credit Card
+2621,974.0,2025-05-31,Returned,credit card
+1190,323.0,2023-04-27,Shipped,CC
+2666,663.0,2022-04-21,Shipped,PayPal
+2688,883.0,11-26-2022,Pending,Credit Card
+2970,73.0,07/03/2024,canceled,Cash on Delivery
+994,376.0,01/12/2022,Delivered,Cash on Delivery
+2743,427.0,2022-10-01,Returned,CC
+2849,346.0,2024/07/14,Delivered,Credit Card
+2123,927.0,11/09/2026,Shipped,Cash on Delivery
+1489,914.0,2025-10-28,Pending,PayPal
+643,933.0,2025-10-18,Delivered,Credit Card
+238,830.0,2023-09-19,Pending,PayPal
+985,774.0,2025-03-20,Shipped,bank transfer
+2941,270.0,2024-02-06,Returned,Bank Transfer
+2086,774.0,2022/01/21,shiped,Cash on Delivery
+843,154.0,2022-10-12,Cancelled,Cash on Delivery
+2957,163.0,01.06.24,Pending,COD
+1344,933.0,2025-12-06,Shipped,Credit Card
+2349,653.0,2026-01-22,Delivred,PayPal
+2284,850.0,July 04 2024,Cancelled,Bank Transfer
+2778,240.0,November 02 2023,Pending,Credit Card
+1764,842.0,2023-11-28,Cancelled,Cash on Delivery
+2976,241.0,2024-01-06,Returned,COD
+2856,8.0,02.01.26,Cancelled,PayPal
+2775,731.0,12/10/2025,Cancelled,N/A
+1688,297.0,09-05-2023,Pending,Bank Transfer
+1051,936.0,2026-12-01,Returned,PayPal
+929,344.0,05-31-2023, Pending,Card
+2528,123.0,December 26 2025, Pending,bank transfer
+361,401.0,2026-08-26,Pending,Credit Card
+330,998.0,December 31 2025,Pending,Credit Card
+2418,109.0,2024-06-27,Returned,PayPal
+2950,630.0,2025-05-17,Returned,paypal
+744,268.0,May 21 2025,Cancelled,COD
+598,823.0,2023-06-16,Shipped,paypal
+1468,773.0,2025-08-09,Cancelled,Bank Transfer
+1560,31.0,2023-10-14,Cancelled,credit card
+2140,412.0,01-30-2024,Shipped,Bank Transfer
+2040,769.0,2023-07-27,Delivered,Cash on Delivery
+2596,166.0,2026-05-05,Cancelled,Bank Transfer
+2004,838.0,2022-05-07,Cancelled,Cash on Delivery
+1042,64.0,2025-06-30,canceled,Cash on Delivery
+1084,691.0,2025-12-12,Pending,Credit Card
+2511,713.0,2026-01-22,SHIPPED,paypal
+109,236.0,2023-06-12,Returned,PayPal
+1894,994.0,09-22-2024,Pending,COD
+2583,645.0,2024-10-27,Shipped,
+2151,133.0,2025-05-21,Cancelled ,credit card
+2753,241.0,22.07.25,Pending,PayPal
+1278,257.0,2026-01-21,Cancelled,bank transfer
+128,826.0,2027-06-04,Pending,Card
+1108,496.0,2026-09-04,Shipped,Card
+2227,361.0,2025-05-27,canceled,COD
+1717,986.0,2022-05-30,SHIPPED,PayPal
+2000,862.0,2022-11-13,Pending,Bank Transfer
+616,349.0,November 16 2023,Returned,Cash on Delivery
+2464,955.0,03-10-2023,delivered,Bank Transfer
+661,542.0,2025-01-10,Pending,Bank Transfer
+1237,,2025-04-08,Cancelled,Cash on Delivery
+365,26.0,2026-05-22,Delivered,Cash on Delivery
+2476,179.0,18/04/2026,shiped,PayPal
+701,350.0,"Mar 10, 2024",Returned,PayPal
+2861,22.0,2022-01-03,Pending,cash on delivery
+2522,101.0,30.08.24,Delivered,Credit Card
+2172,74.0,2025-09-13,Delivered,PayPal
+591,408.0,2023-05-21,Shipped,Credit Card
+504,36.0,2023-03-10,Shipped,credit card
+623,689.0,10.06.24,Shipped,PayPal
+2080,500.0,2023-06-01,Delivered,Cash on Delivery
+2426,674.0,2022-10-18,Shipped,Bank Transfer
+157,694.0,2022-06-05,Cancelled,Credit Card
+1947,492.0,2026-07-03,Cancelled,COD
+956,819.0,2022-03-06,Cancelled ,null
+1314,708.0,2022-08-08,Pending,-
+1078,328.0,2022-08-06,shiped,null
+1730,538.0,2023-05-06,SHIPPED,Cash on Delivery
+1619,279.0,06/01/2024, Pending,cash on delivery
+1437,512.0,2025-11-20, Pending,bank transfer
+1188,366.0,"Nov 09, 2023",Returned,cash on delivery
+2613,652.0,2024-03-29,Cancelled,PayPal
+2969,354.0,09-02-2024,Cancelled,Cash on Delivery
+7,970.0,2023-11-07,Shipped,PayPal
+1901,331.0,"Feb 19, 2023",Cancelled,Cash on Delivery
+2595,567.0,"Mar 17, 2023",Shipped,Bank Transfer
+1159,951.0,2025-01-13,Shipped,Credit Card
+602,134.0,2022-12-12,Cancelled ,Credit Card
+1026,621.0,2023-02-25,Shipped,Bank Transfer
+2005,310.0,2022-06-05,Returned,paypal
+595,708.0,2026-10-22,Shipped,Cash on Delivery
+1925,948.0,2022/02/21,Shipped,PayPal
+2651,291.0,2026-01-01,Returned,Bank Transfer
+2419,1898.0,"Aug 28, 2022",Delivered,PayPal
+958,551.0,2023-07-27,Pending,Bank Transfer
+898,681.0,2024-12-18,Shipped,CC
+1727,992.0,05.05.25,Delivered,PayPal
+1639,,2024-02-07,Returned,Bank Transfer
+739,410.0,2024-11-30,Pending,Bank Transfer
+2559,657.0,"Jul 01, 2026",shiped,PayPal
+1745,328.0,2025-05-25,Shipped,Bank Transfer
+2026,942.0,09-10-2024, Pending,PayPal
+2590,121.0,2026-07-28,Pending,paypal
+1596,666.0,2022-01-14,delivered,Cash on Delivery
+834,421.0,2023-02-24,Delivered,Cash on Delivery
+941,302.0,2022-01-04,delivered,cash on delivery
+2551,863.0,September 03 2025,shiped,Bank Transfer
+630,377.0,December 03 2023,Delivered,Card
+1620,261.0,2023-05-31,Pending,Bank Transfer
+2150,609.0,August 12 2023,Cancelled ,credit card
+770,934.0,2026-04-01,Shipped,Credit Card
+216,74.0,2025-09-12, Pending,Bank Transfer
+1611,963.0,25.07.25,Delivered,Bank Transfer
+2617,212.0,2026-08-12,shiped,PayPal
+1463,208.0,2026-06-09,Cancelled,Credit Card
+2394,983.0,2025-04-29,canceled,Credit Card
+292,328.0,2022-02-06,Returned,PayPal
+2067,346.0,2022-09-25,Cancelled,Bank Transfer
+2550,438.0,2022-10-29,Cancelled,COD
+970,112.0,2022-08-21,SHIPPED,credit card
+2676,953.0,2026/11/18,Returned,PayPal
+227,321.0,2022-07-20,shiped,Cash on Delivery
+542,11.0,2023-07-25,Cancelled,Cash on Delivery
+921,743.0,2025-03-30,Pending,bank transfer
+2792,,10-22-2026,Pending,credit card
+1992,829.0,"Mar 07, 2025", Pending,Card
+1909,353.0,2026/04/16,Shipped,PayPal
+217,345.0,August 01 2022,Pending,paypal
+720,473.0,2023-02-24,Cancelled,credit card
+892,343.0,08-05-2023,Shipped,PayPal
+1719,887.0,2025-11-17,Returned,bank transfer
+1700,789.0,"Apr 29, 2025",Cancelled,Credit Card
+1673,231.0,2022-07-07,Delivered,Bank Transfer
+174,196.0,"Sep 08, 2022",Delivered,Credit Card
+2984,732.0,2022-01-18,Delivered,COD
+1887,247.0,03/07/2023, Pending,PayPal
+2175,303.0,2023-09-04,Shipped,PayPal
+2553,99.0,2025-08-02,Shipped,credit card
+2262,435.0,2024-02-28,Returned,Credit Card
+1799,1610.0,2024-10-12,Shipped,Bank Transfer
+322,481.0,2023/04/01,SHIPPED,COD
+324,488.0,2022-02-14,shiped,Credit Card
+270,579.0,2022-11-07,canceled,Credit Card
+875,115.0,2025-03-10, Pending,credit card
+2329,289.0,2025-08-08,Pending,Cash on Delivery
+754,392.0,2024-09-30,Pending,PayPal
+2929,376.0,25.11.25,Pending,Cash on Delivery
+427,686.0,2022-10-19,Delivred,Cash on Delivery
+4,595.0,2026-07-14, Pending,Bank Transfer
+1149,178.0,2025/09/14,Cancelled,COD
+1088,280.0,22/10/2022,shiped,Credit Card
+2547,766.0,2023-08-01,Pending,Bank Transfer
+1844,221.0,05-12-2023,Shipped,Cash on Delivery
+565,725.0,"Jun 21, 2022",Pending,Cash on Delivery
+2300,584.0,"Nov 30, 2022",Cancelled,PayPal
+1102,332.0,27/06/2022,Returned,bank transfer
+1381,639.0,2022-04-28,Cancelled,credit card
+357,919.0,2022-03-21,Delivered,credit card
+2070,183.0,"Jan 30, 2024",Shipped,PayPal
+1029,285.0,22/05/2023,Returned,Card
+2975,42.0,2022-10-14,Shipped,Credit Card
+1654,490.0,February 13 2022,Returned,CC
+2467,594.0,2025/05/09,Cancelled ,PayPal
+2610,673.0,2023-05-20,Pending,paypal
+1828,525.0,2025-12-23,Delivered,COD
+2396,697.0,2022-06-25,Cancelled,bank transfer
+1243,455.0,05.05.26,Cancelled,bank transfer
+474,962.0,"Feb 18, 2022",Shipped,CC
+247,511.0,2023-08-01,Delivered,Credit Card
+201,765.0,10/12/2023,Returned,COD
+2748,336.0,02/02/2024,Pending,paypal
+1684,318.0,2023-06-19,Returned,Credit Card
+1493,803.0,2026-08-27,canceled,credit card
+181,889.0,2027-05-28,Cancelled,Credit Card
+1731,1898.0,2023-09-28,Cancelled,PayPal
+350,977.0,August 03 2026, Pending,credit card
+2270,532.0,06.01.24,Shipped,cash on delivery
+1800,929.0,2022-12-10,Cancelled,Cash on Delivery
+1723,858.0,"Mar 28, 2022",SHIPPED,Bank Transfer
+1679,88.0,2023-07-09, Pending,Credit Card
+2742,316.0,15/10/2025,Cancelled ,Cash on Delivery
+1618,35.0,2025-07-12,Returned,cash on delivery
+1933,8.0,January 14 2022,Shipped,credit card
+1126,743.0,January 19 2023,Shipped,cash on delivery
+1806,691.0,14/01/2025,Shipped,paypal
+1807,134.0,"Sep 03, 2024",Pending,Credit Card
+2109,846.0,2025-02-11,Cancelled,Bank Transfer
+2865,671.0,2023-04-22,delivered,PayPal
+1440,787.0,05-13-2026,Pending,Bank Transfer
+345,87.0,2023-12-27,Pending,Cash on Delivery
+2216,254.0,2024/03/17,Delivred,Bank Transfer
+2314,99.0,"Sep 23, 2023",Delivered,PayPal
+731,810.0,06-20-2024,Shipped,PayPal
+1129,737.0,"Apr 11, 2022",Cancelled,Bank Transfer
+2288,573.0,2022-05-05,Shipped,bank transfer
+588,260.0,2024-01-28,Shipped,Credit Card
+1436,200.0,06-21-2023,Returned,PayPal
+1156,622.0,2026-07-22,Delivred,Credit Card
+177,622.0,27/03/2022,Returned,Bank Transfer
+455,653.0,2025-03-08,Returned,PayPal
+373,253.0,2025-12-21,Pending,Card
+2611,496.0,2022/11/28,Returned,Cash on Delivery
+2534,635.0,2025-04-19,SHIPPED,Credit Card
+2921,263.0,2022-05-31,Cancelled,Credit Card
+2188,126.0,2025-12-23,Delivered,Card
+2468,306.0,2023-03-03,Delivred,Cash on Delivery
+2896,818.0,2025/08/15,Returned,Cash on Delivery
+1325,501.0,September 16 2023,Cancelled,Credit Card
+2206,,2024-12-18,shiped,PayPal
+601,628.0,26/05/2024,Cancelled,PayPal
+317,620.0,2025-03-22, Pending,Bank Transfer
+2751,278.0,2022-07-09,Delivered,N/A
+783,39.0,2025-05-28,Shipped,paypal
+2458,311.0,2025-02-01,Delivred,cash on delivery
+2796,881.0,05-06-2025,Pending,CC
+1267,946.0,2025-03-26,Pending,bank transfer
+2544,390.0,21.06.24,Returned,Cash on Delivery
+593,363.0,02/06/2026,Delivered,Bank Transfer
+2299,308.0,2024-10-11,Pending,Credit Card
+2395,974.0,2024/08/08,Pending,Bank Transfer
+2871,539.0,"Sep 05, 2022",Shipped,bank transfer
+1837,604.0,"Jun 10, 2024",Cancelled,Credit Card
+2979,60.0,2024-11-20,Cancelled,Cash on Delivery
+1284,,2022-11-21,Cancelled ,Credit Card
+1878,397.0,2025-12-13,Cancelled,COD
+2207,401.0,2025-08-09,Pending,Credit Card
+983,836.0,2023-12-22,Cancelled,credit card
+283,374.0,2022-03-03,Returned,Bank Transfer
+186,523.0,2024-04-07,Pending,Cash on Delivery
+453,139.0,04-29-2026,Cancelled,Credit Card
+1079,45.0,2025-09-25,canceled,Bank Transfer
+2672,553.0,July 19 2025,Delivered,PayPal
+1527,714.0,05-22-2024,Cancelled,credit card
+1559,666.0,08-21-2022,Delivered,Credit Card
+2589,264.0,2023-10-19,Cancelled,Bank Transfer
+1441,510.0,2026-01-27,Cancelled,Cash on Delivery
+2027,798.0,2025-10-28,Delivered,Credit Card
+2405,335.0,2025-09-17,Returned,Cash on Delivery
+1740,795.0,"Jul 09, 2024",canceled,Bank Transfer
+696,15.0,2026-05-22,Cancelled,Credit Card
+1248,140.0,2026-06-29,Pending,COD
+1354,403.0,2023-05-02,Cancelled,Card
+1119,760.0,2026-02-18,delivered,Bank Transfer
+849,423.0,2026-05-25,Delivered,Cash on Delivery
+2346,758.0,21.06.24,Returned,PayPal
+2354,316.0,03-05-2026, Pending,COD
+2210,80.0,03-14-2026,Cancelled,credit card
+2604,344.0,2023-08-16,Returned,bank transfer
+1838,604.0,2023-12-11, Pending,
+548,909.0,2022-06-05,Pending,Cash on Delivery
+2333,718.0,2024-04-05,Delivered,Credit Card
+2793,502.0,2023-08-10,Cancelled,Cash on Delivery
+1216,400.0,2022/08/10,Shipped,Credit Card
+924,517.0,2024/04/29,Pending,PayPal
+607,580.0,2023-08-01,Shipped,PayPal
+1368,255.0,2022-10-17,Cancelled,bank transfer
+2500,1738.0,04.12.26,Returned,Cash on Delivery
+2833,213.0,2024-05-07,Pending,Cash on Delivery
+814,602.0,2022-01-05,Cancelled,Credit Card
+1584,981.0,2022-07-08,Cancelled,CC
+1353,46.0,2024-06-11,Pending,
+796,523.0,2025-09-02,Shipped,Credit Card
+1062,281.0,"May 06, 2022", Pending,cash on delivery
+1131,305.0,2022-06-14,Delivered,Credit Card
+1678,214.0,2023-11-17,Cancelled,bank transfer
+2832,121.0,2023-12-30,shiped,Bank Transfer
+511,560.0,2026-08-12,Returned,Cash on Delivery
+1103,104.0,2025-01-20,Pending,Credit Card
+2780,694.0,2026-07-16,delivered,Credit Card
+1702,,2024-01-03,Cancelled,Cash on Delivery
+1913,233.0,15.12.24,Cancelled,Cash on Delivery
+288,938.0,14/03/2024,shiped,paypal
+1289,80.0,2023-05-15,Delivered,Bank Transfer
+961,161.0,"May 10, 2026",shiped,CC
+76,714.0,2024-03-31,Cancelled,PayPal
+2480,885.0,2025-03-14,Delivered,PayPal
+1175,607.0,2022-04-16,Shipped,Bank Transfer
+100,287.0,2026/09/10,Cancelled,Credit Card
+750,501.0,August 31 2022,Cancelled,Cash on Delivery
+1635,47.0,2023-07-16,Returned,Bank Transfer
+1257,791.0,2025-02-16,Cancelled,-
+306,113.0,2024-04-11,canceled,Credit Card
+316,788.0,2026-02-28, Pending,bank transfer
+1552,88.0,2023-01-28,Returned,Bank Transfer
+72,555.0,2025-10-30,Shipped,Credit Card
+309,490.0,2023-08-13,Shipped,cash on delivery
+1848,879.0,November 23 2022,Cancelled,Cash on Delivery
+2321,237.0,2023-11-10,Cancelled ,Cash on Delivery
+1769,937.0,02.10.26,Pending,null
+2607,871.0,2023-01-16,SHIPPED,COD
+2773,879.0,2022-12-14,canceled,Bank Transfer
+2145,407.0,2024-10-14,Shipped,cash on delivery
+1690,674.0,2026-04-28,Returned,Bank Transfer
+1270,781.0,2026-08-05,Shipped,PayPal
+37,15.0,2022/05/02,Shipped,Card
+1461,,2026-02-02,Shipped,CC
+2085,951.0,2025-01-06,Cancelled,Cash on Delivery
+982,445.0,2026-02-28,Shipped,Cash on Delivery
+678,362.0,2022-10-04,Pending,credit card
+997,640.0,2025-12-02,Cancelled ,Bank Transfer
+826,66.0,2024/04/27,Cancelled,Credit Card
+666,298.0,2022-01-02,Delivred,Bank Transfer
+335,221.0,2024-05-15,shiped,Credit Card
+124,128.0,March 10 2022,Returned,Bank Transfer
+1958,16.0,2026-05-10,Delivered,Cash on Delivery
+1952,518.0,2022-05-31,Shipped,PayPal
+1315,263.0,2024-12-17,Returned,Bank Transfer
+1291,684.0,03-15-2025,Shipped,Credit Card
+366,868.0,"Sep 09, 2025",Cancelled,Cash on Delivery
+285,36.0,2022-07-10,Cancelled,Cash on Delivery
+488,408.0,January 22 2022,Pending,PayPal
+1491,223.0,"Sep 24, 2024",Returned,Credit Card
+2907,336.0,2026-06-17,delivered,Bank Transfer
+1505,676.0,03-20-2025,Cancelled,PayPal
+2279,201.0,2022-05-18, Pending,Cash on Delivery
+2645,703.0,06.04.23,Pending,Credit Card
+2546,443.0,2023-09-01,Delivered,cash on delivery
+2443,214.0,2024-05-14,Pending,PayPal
+1967,242.0,2025-01-24,Returned,Bank Transfer
+1801,528.0,September 01 2024,Shipped,Cash on Delivery
+2249,935.0,13/06/2022,Pending,bank transfer
+2733,279.0,01.02.22,Pending,Cash on Delivery
+954,274.0,2026-04-05,Returned,Bank Transfer
+118,,2026-04-03,Cancelled,COD
+392,380.0,2024/03/16,Returned,Credit Card
+1178,681.0,2023/07/06,Delivered,Credit Card
+1064,904.0,"Jun 09, 2026",shiped,credit card
+599,576.0,2026-11-21,Delivered,Cash on Delivery
+492,41.0,2025-08-21,Pending,CC
+615,994.0,2025-10-13,Delivered,Credit Card
+918,225.0,2022/07/31,Cancelled,Cash on Delivery
+2230,772.0,2024-12-18,canceled,CC
+1605,587.0,2022-05-22,Returned,
+167,315.0,2025-06-19,delivered,Bank Transfer
+2812,298.0,2022-06-10,Delivered,Credit Card
+841,625.0,01.08.23,Pending,Credit Card
+273,420.0,2024-09-02,Cancelled,Bank Transfer
+1820,319.0,2024-07-15,Shipped,CC
+2350,383.0,08.03.23,shiped,Credit Card
+540,470.0,2023-08-24,Returned,Credit Card
+1662,737.0,2023-09-20,Shipped,bank transfer
+2246,365.0,2022-07-10, Pending,Credit Card
+1883,57.0,2025-04-16,delivered,Credit Card
+1107,299.0,30.04.25,SHIPPED,paypal
+1753,129.0,"Dec 05, 2023",Cancelled,Cash on Delivery
+1140,273.0,2024-07-20,Cancelled,PayPal
+62,7.0,2022-06-15,Delivered,PayPal
+780,763.0,2026-03-09,Pending,PayPal
+689,512.0,2023-06-10,Pending,PayPal
+2358,1872.0,2023-12-13,Delivered,PayPal
+2509,84.0,2027-02-01,SHIPPED,Cash on Delivery
+1070,584.0,2022-11-19,Returned,PayPal
+1951,351.0,2024-09-13,Shipped,PayPal
+1282,257.0,2022-07-14,Pending,paypal
+2081,651.0,2024/04/04,Pending,-
+2889,138.0,2025-01-22,Pending,PayPal
+1771,614.0,February 22 2025, Pending,PayPal
+1879,648.0,2024-01-17,Delivered,Cash on Delivery
+579,222.0,2026-09-26,Returned,PayPal
+778,899.0,2022-09-22,Shipped,COD
+293,53.0,2026-01-17,Pending,paypal
+460,514.0,2022/01/28,Pending,paypal
+35,257.0,"Sep 24, 2026",Pending,Cash on Delivery
+1090,688.0,2022-11-09,Cancelled ,PayPal
+543,729.0,2026-10-03,Returned,Bank Transfer
+1973,487.0,2024-04-01,Cancelled,CC
+998,807.0,21.06.24,Returned,Card
+257,941.0,2025-03-21,Delivered,Credit Card
+371,400.0,2024-08-28,Cancelled,Credit Card
+81,772.0,2024-05-07,canceled,Credit Card
+564,90.0,05/05/2023,shiped,credit card
+497,923.0,2024-01-17,Cancelled,PayPal
+729,461.0,2026-01-08,Shipped,CC
+1022,854.0,May 12 2026,SHIPPED,Bank Transfer
+1703,753.0,"Jan 11, 2026",Returned,Credit Card
+446,470.0,2026-03-13,Returned,N/A
+2634,514.0,2024-04-02,Shipped,Cash on Delivery
+2661,224.0,2023-07-18,Returned,bank transfer
+2711,374.0,2023-01-09,canceled,Cash on Delivery
+1689,1775.0,2022-05-05,shiped,COD
+517,5.0,2025/06/04,Shipped,Credit Card
+2883,552.0,2022-10-05,Returned,PayPal
+1382,,2024-02-29,Pending,CC
+1009,1809.0,2023-08-03,shiped,Credit Card
+1572,880.0,01.08.25, Pending,PayPal
+433,670.0,2026-07-09,Delivered,Cash on Delivery
+2981,130.0,May 26 2026,Pending,cash on delivery
+276,367.0,February 08 2025,Cancelled,Cash on Delivery
+1047,112.0,29/06/2026,Pending,PayPal
+1788,343.0,2022-01-07,Pending,Credit Card
+282,359.0,10-21-2022,Cancelled,PayPal
+1956,214.0,2025/04/21,Delivered,Bank Transfer
+2063,719.0,2025-12-12,canceled,PayPal
+646,469.0,2023-09-02,Returned,Bank Transfer
+1965,301.0,2026-04-04,Returned,PayPal
+2356,526.0,2022-04-07,SHIPPED,Credit Card
+2639,689.0,2025/10/13,Pending,Cash on Delivery
+2261,319.0,10-02-2026,Pending,Credit Card
+1224,168.0,2022-06-10,SHIPPED,Bank Transfer
+39,842.0,October 20 2022,Cancelled,Credit Card
+336,939.0,25/03/2026,Returned,Card
+1168,786.0,2024-04-19,Delivered,Bank Transfer
+541,598.0,2026-05-26,Shipped,PayPal
+943,612.0,2024-05-16,Delivered,Credit Card
+383,239.0,2024-11-28,Pending,Cash on Delivery
+2620,348.0,2023-09-25,Cancelled,credit card
+885,263.0,2025-03-26,Cancelled,PayPal
+240,705.0,2026-10-07,Delivred,Cash on Delivery
+2494,872.0,31/12/2022,SHIPPED,Credit Card
+1738,794.0,2024-03-28,Delivered,Cash on Delivery
+2371,910.0,2025-10-04,Delivered,Bank Transfer
+1456,741.0,2024-03-10,Pending,COD
+2001,890.0,2025-10-01,Pending,COD
+2777,628.0,May 02 2022,Delivered,Credit Card
+2250,846.0,2022-11-14,Pending,Bank Transfer
+1206,664.0,2024-10-26,SHIPPED,Bank Transfer
+1820,319.0,2024-07-15,Shipped,CC
+2003,378.0,2023-03-11,Pending,bank transfer
+2377,690.0,24.05.25,Delivered,paypal
+243,687.0,2022/02/27,SHIPPED,Credit Card
+2885,919.0,"Oct 31, 2023",Cancelled,Card
+569,642.0,2022-04-21,Delivered,-
+2231,608.0,2024-09-24,SHIPPED,bank transfer
+218,665.0,03-15-2023,Returned,PayPal
+649,587.0,2024-04-29,Returned,CC
+2010,54.0,2025-10-07,Pending,credit card
+1227,32.0,October 01 2024,Cancelled ,CC
+2714,1000.0,22/06/2026,Delivered,Credit Card
+1985,391.0,2023/05/05,Delivered,COD
+757,794.0,2024-06-25,Cancelled ,Card
+146,1868.0,2024-08-03,Cancelled,Cash on Delivery
+289,1665.0,10.06.22,Delivered,credit card
+2831,203.0,2023/09/12,SHIPPED,PayPal
+560,565.0,2024-01-11,Returned,Credit Card
+59,756.0,2022-01-26,Cancelled,Cash on Delivery
+1687,502.0,2022-12-15,Pending,PayPal
+2809,,2024-10-30,Cancelled,PayPal
+221,121.0,April 20 2024,Pending,
+232,946.0,2024-09-09,Delivered,PayPal
+926,201.0,"Aug 16, 2026",Pending,paypal
+2624,956.0,2025-09-15,Pending,bank transfer
+147,17.0,2025-12-29,Returned,Credit Card
+2059,129.0,2025-10-31,Delivered,Credit Card
+1556,938.0,2023-02-22,Pending,credit card
+84,815.0,December 18 2022,delivered,Cash on Delivery
+1292,98.0,2025-11-13,Cancelled,Card
+1734,1000.0,2023-02-17,Delivered,Card
+244,114.0,2022-12-13,delivered,Bank Transfer
+771,882.0,2023-11-16,Returned,Credit Card
+1077,911.0,03-26-2024,Delivered,Bank Transfer
+2185,374.0,17.11.24,Cancelled,PayPal
+2362,,"Dec 07, 2024",Shipped,CC
+1285,458.0,2026-03-27,Cancelled,Bank Transfer
+182,1760.0,February 04 2022,Returned,PayPal
+795,1862.0,2026-04-10,Delivered,PayPal
+1978,314.0,October 04 2025,Pending,Cash on Delivery
+1818,107.0,2023/08/07,Delivered,PayPal
+576,1804.0,2025-05-29,Cancelled,Cash on Delivery
+2218,678.0,2024-10-08,delivered,Cash on Delivery
+2529,764.0,2023-10-16, Pending,Bank Transfer
+1132,772.0,16.07.23,Cancelled,Bank Transfer
+1996,538.0,07/05/2024,Shipped,Card
+1811,489.0,09/09/2023,Pending,Cash on Delivery
+1195,289.0,2025-03-06,SHIPPED,Cash on Delivery
+2223,724.0,2024-03-27,Shipped,Bank Transfer
+304,242.0,2025-08-15,Pending,bank transfer
+2630,758.0,October 29 2023,shiped,Credit Card
+1309,777.0,2025-10-22,Pending,paypal
+1295,793.0,2022-03-31,Delivred,PayPal
+1726,295.0,2024-06-01,Shipped,cash on delivery
+786,27.0,2026-11-10,canceled,
+1885,677.0,2024/01/12, Pending,Credit Card
+212,726.0,2026-09-07,Cancelled,Credit Card
+2866,681.0,2022-03-19,Delivred,PayPal
+2049,922.0,2026-10-09,Cancelled,PayPal
+2304,148.0,2022-03-08,Returned,PayPal
+2383,,2022-02-15,Delivered,CC
+2986,868.0,2025-09-19,Delivred,Cash on Delivery
+1370,861.0,2025-09-10,Pending,Credit Card
+1610,435.0,2026-09-06,Cancelled ,Bank Transfer
+571,31.0,01-19-2026,Pending,N/A
+465,258.0,"May 06, 2024",Cancelled,Credit Card
+1824,879.0,2025-09-09,Returned,
+2028,186.0,2023-02-06,Cancelled ,Credit Card
+2684,493.0,2023-12-20,Returned,Bank Transfer
+1478,318.0,26.08.24,Returned,paypal
+2570,993.0,2025-06-01,Delivered,bank transfer
+117,876.0,2026-11-22,Delivered,Bank Transfer
+461,785.0,2023-01-19,Cancelled,Cash on Delivery
+1813,885.0,2022-07-20,Cancelled,Card
+621,525.0,2024-05-03,Returned,credit card
+2526,967.0,"Jun 29, 2022",Delivered,PayPal
+2075,680.0,17.01.24,Pending,Credit Card
+2466,591.0,2023-12-13,Cancelled,Bank Transfer
+978,31.0,09.07.26,Returned,bank transfer
+1395,499.0,2023-06-11,delivered,Credit Card
+1757,259.0,23.10.24,Delivered,cash on delivery
+712,536.0,2022-10-22,Shipped,PayPal
+1686,572.0,2022-07-18,Delivered,PayPal
+1903,460.0,12-20-2023,Cancelled,CC
+405,474.0,2022/01/31,Returned,Cash on Delivery
+430,261.0,02/06/2023,Pending,null
+1417,932.0,04.04.26,Cancelled,Bank Transfer
+2746,823.0,2023-10-18,Cancelled,Credit Card
+518,986.0,08/01/2023,Returned,COD
+2263,463.0,2026-09-18,Pending,Bank Transfer
+769,911.0,01.11.26,Shipped,Credit Card
+2783,318.0,"Aug 05, 2025",Shipped,Credit Card
+46,110.0,2024-04-15,Cancelled,Bank Transfer
+2186,274.0,2024-12-05,Delivered,Credit Card
+467,,2026-02-14,SHIPPED,Cash on Delivery
+1650,984.0,"Aug 29, 2026",Delivred,Bank Transfer
+2393,955.0,June 04 2023,Delivered,Bank Transfer
+2251,457.0,2025-07-05,Cancelled,Credit Card
+2805,575.0,2025-03-11,Shipped,Credit Card
+810,736.0,2025-04-09,Delivered,Cash on Delivery
+690,580.0,March 03 2022,Pending,Credit Card
+2479,337.0,2026-03-24,Returned,Cash on Delivery
+758,626.0,2026-12-05,Delivered,Card
+986,,2025-02-28,Delivered,PayPal
+2660,884.0,01.11.25,Delivered,Credit Card
+753,838.0,April 25 2025,Cancelled,COD
+1432,374.0,2024-09-15,Returned,Bank Transfer
+307,629.0,2022/04/07,Pending,COD
+482,903.0,2024-04-16,Delivered,PayPal
+162,927.0,05.07.22,SHIPPED,bank transfer
+1301,27.0,01.08.25,Delivered,cash on delivery
+923,565.0,2023-09-02,Cancelled,cash on delivery
+1541,149.0,"Dec 05, 2026",Returned,CC
+852,726.0,2025-12-04,Delivered,PayPal
+449,694.0,2025-01-12,Shipped,Bank Transfer
+1939,32.0,2022-06-30,canceled,Bank Transfer
+652,390.0,2023-03-30,Cancelled,Bank Transfer
+1186,483.0,11/01/2025,SHIPPED,Bank Transfer
+2290,891.0,2023-03-09,Cancelled,CC
+2361,251.0,17.07.22,Returned,Cash on Delivery
+2644,442.0,2025-11-01,SHIPPED,Credit Card
+1075,258.0,03-14-2024,Returned,Bank Transfer
+2924,658.0,March 14 2024,Delivered,Cash on Delivery
+1201,1535.0,2024-10-25,Pending,Credit Card
+609,675.0,02-10-2025,Pending,Bank Transfer
+2642,590.0,2025/02/18,Returned,COD
+1323,367.0,2024-01-21,Delivered,PayPal
+912,650.0,2025-09-15,Cancelled,Bank Transfer
+1642,289.0,2023-08-01,Returned,PayPal
+2450,687.0,"Jul 10, 2024",Pending,Credit Card
+1055,538.0,2026-09-10,Cancelled,Credit Card
+2454,142.0,2024-02-10,Cancelled ,-
+40,976.0,2023-07-29,Returned,Credit Card
+31,390.0,09/07/2026,Cancelled,CC
+2638,881.0,2023-03-05,Pending,PayPal
+1977,82.0,2024-08-23,Delivered,Credit Card
+732,369.0,14/09/2026,Cancelled,
+2967,306.0,2026-07-06,Shipped,PayPal
+1390,651.0,2026-09-07,Shipped,Cash on Delivery
+1509,350.0,2025-02-14,Shipped,Cash on Delivery
+1874,25.0,27.08.22,Delivred,paypal
+2799,,2026-08-27,Returned,CC
+388,994.0,2026-09-08,Cancelled,Credit Card
+2410,137.0,2025-08-13,Returned,Cash on Delivery
+1067,366.0,07/04/2023,Delivered,COD
+2726,43.0,2023-12-17,Pending,Credit Card
+377,22.0,2024-06-21,Pending,Bank Transfer
+1293,537.0,11/09/2026,Pending,Bank Transfer
+249,263.0,2024-08-14,delivered,Cash on Delivery
+1817,591.0,2022-08-31,Cancelled,Bank Transfer
+2652,763.0,2025-12-04,Delivered,Bank Transfer
+1264,896.0,2022-11-16,Cancelled,cash on delivery
+2082,579.0,11.05.24,Returned,Cash on Delivery
+44,644.0,2022-06-24,Shipped,PayPal
+2972,665.0,2023-10-03,Delivered,Bank Transfer
+456,322.0,2026-03-29,Returned,COD
+2980,942.0,2024-05-19,Shipped,
+2771,794.0,2024-09-23,shiped,Bank Transfer
+1880,909.0,14/04/2023,Delivred,Bank Transfer
+2095,480.0,2025-07-08,canceled,Credit Card
+415,739.0,2026-06-20,Cancelled,PayPal
+2113,358.0,2023-06-28,Cancelled,Card
+2205,2.0,2025-07-03,Cancelled,Bank Transfer
+1716,523.0,2023-10-29,Shipped,cash on delivery
+115,564.0,"Jul 21, 2024",Returned,Bank Transfer
+1080,488.0,2023-11-09,Cancelled,bank transfer
+2204,699.0,2026-11-04,Delivered,Credit Card
+1369,3.0,December 17 2024,Returned,PayPal
+2330,913.0,2024-08-29,Pending,Bank Transfer
+1916,254.0,June 24 2026,Delivered,PayPal
+2659,914.0,2023-03-15,Cancelled,Card
+2752,941.0,2026-09-24,Returned,PayPal
+2174,333.0,2026-01-04,Shipped,COD
+1306,622.0,2023-11-16,Cancelled,Cash on Delivery
+2888,30.0,2022-04-25,Returned,Cash on Delivery
+170,654.0,2025-08-24,Cancelled,Credit Card
+749,481.0,2026-09-26,Cancelled,Cash on Delivery
+2851,,2026-09-23,Pending,PayPal
+1467,,2024-10-20,Pending,Credit Card
+523,219.0,2025-10-14,Cancelled,COD
+2119,1803.0,30/11/2024,Shipped,PayPal
+1720,297.0,2022-02-15, Pending,Credit Card
+713,132.0,19.02.23,Returned,Credit Card
+1316,491.0,2023-07-24,Cancelled,COD
+1221,700.0,2026-05-31,canceled,
+917,498.0,2024-06-08,Shipped,PayPal
+804,127.0,2026-05-08,Cancelled,Credit Card
+1068,109.0,2025/10/31,Shipped,Cash on Delivery
+525,79.0,2025-12-01,Delivred,Credit Card
+2041,965.0,2023-08-02,Shipped,Credit Card
+722,769.0,"Feb 26, 2023",Returned,PayPal
+1937,408.0,2024/04/15,Cancelled,Bank Transfer
+977,356.0,29/04/2025,Pending,Cash on Delivery
+746,928.0,22.12.24,Returned,Cash on Delivery
+526,427.0,2025/11/28,Cancelled,PayPal
+471,197.0,2025-05-15,Delivered,Cash on Delivery
+338,521.0,January 02 2025,Cancelled,Credit Card
+567,162.0,2026-08-16,Delivered,Credit Card
+2019,553.0,2023-12-25,Shipped,Credit Card
+1981,491.0,"Apr 21, 2023",Cancelled ,-
+1949,792.0,2022-06-02,Shipped,Bank Transfer
+2324,326.0,"Jul 16, 2022",shiped,Cash on Delivery
+2343,839.0,18/12/2024,Cancelled ,PayPal
+1024,469.0,2026-11-02,SHIPPED,cash on delivery
+2647,141.0,2026-06-13,Shipped,PayPal
+1487,993.0,"Apr 19, 2023",Pending,credit card
+626,4.0,07-10-2026,Delivered,CC
+2423,224.0,2025-08-16,Shipped,CC
+53,407.0,2025/08/21,Shipped,bank transfer
+2194,605.0,03/05/2026,canceled,Credit Card
+2132,304.0,2023-03-02,Cancelled ,Cash on Delivery
+196,212.0,29/10/2024,Shipped,Credit Card
+1380,924.0,2026-04-04,Returned,null
+645,,2023-11-11,Returned,Credit Card
+66,,2024-01-15,shiped,Bank Transfer
+2842,444.0,2023-09-19,Cancelled,Bank Transfer
+1670,105.0,2022-10-03,Cancelled ,credit card
+424,749.0,2023-11-11, Pending,Credit Card
+399,385.0,2025-07-02,Returned,Bank Transfer
+784,170.0,2024-01-04,Delivered,Credit Card
+2963,123.0,2022-09-19,Cancelled,Credit Card
+284,29.0,2022-03-28,delivered,credit card
+1987,481.0,2022-08-06,Returned,PayPal
+1414,963.0,11-23-2025,Cancelled,PayPal
+1253,589.0,03-24-2025,SHIPPED,PayPal
+1443,533.0,2027-03-08,Delivered,Credit Card
+1897,644.0,2022-02-07,Cancelled,cash on delivery
+1063,779.0,2025-05-14,Returned,paypal
+1749,141.0,2025-05-01,Shipped,Bank Transfer
+1355,812.0,2022-04-24,Cancelled,PayPal
+1836,,2022-05-01,Returned,Credit Card
+1331,591.0,2024-03-03,SHIPPED,Credit Card
+2295,1887.0,2022-06-18,Cancelled,COD
+1641,867.0,2022-04-24,Delivered,PayPal
+904,841.0,2022-08-10,canceled,PayPal
+300,106.0,2025-07-17,Delivered,Cash on Delivery
+1142,342.0,"Nov 10, 2026",Cancelled,Credit Card
+2946,724.0,2025-01-30,Returned,PayPal
+2867,126.0,2022-09-21,Returned,Bank Transfer
+2899,49.0,"Jul 24, 2026",Returned,Credit Card
+2862,868.0,2024-06-22,canceled,Credit Card
+1251,532.0,2023-10-18,Shipped,Bank Transfer
+2415,718.0,2022-01-09,Shipped,Cash on Delivery
+553,573.0,2023-12-08,shiped,PayPal
+829,268.0,2025-05-17,Shipped,PayPal
+198,221.0,2025-09-19,Delivered,PayPal
+2997,485.0,2022-06-11,Shipped,Bank Transfer
+2797,420.0,2025-07-09,Delivered,cash on delivery
+2766,50.0,24/08/2025,Pending,CC
+2084,,2026-11-15,Delivered,
+1144,262.0,2023-12-05,SHIPPED,Bank Transfer
+1569,488.0,August 30 2025,Cancelled,Cash on Delivery
+2524,619.0,2025-07-08,Shipped,Cash on Delivery
+1166,1659.0,2026/01/14, Pending,Credit Card
+1027,194.0,2024-11-21,Returned,Bank Transfer
+2641,648.0,February 03 2025,Shipped,Credit Card
+2939,420.0,2026-05-24,Pending,Bank Transfer
+603,458.0,2023-09-19,Pending,Cash on Delivery
+387,159.0,10-11-2024,Returned,Bank Transfer
+2176,863.0,25/01/2023,Cancelled,Credit Card
+2916,472.0,2025-09-24,Delivered,Credit Card
+1336,731.0,17.12.25,canceled,Bank Transfer
+2705,405.0,2026-01-13,Returned,credit card
+805,837.0,20/08/2022,Delivered,cash on delivery
+953,202.0,"Sep 06, 2025",Pending,Cash on Delivery
+493,999.0,2024-02-03,Shipped,PayPal
+697,400.0,2026-04-24,SHIPPED,Cash on Delivery
+341,967.0,07-05-2024,Pending,paypal
+2824,1504.0,2025-05-30,Returned,Cash on Delivery
+2887,992.0,2025-10-18,Shipped,Credit Card
+166,189.0,2022-07-21,Returned,CC
+2698,148.0,2024-12-12,Cancelled,bank transfer
+1424,334.0,2026-01-30,Cancelled ,paypal
+1637,616.0,2024-01-18,canceled,Cash on Delivery
+485,795.0,2024-06-07,Returned,Cash on Delivery
+1810,430.0,2026-09-29,Cancelled,Cash on Delivery
+2584,707.0,01/07/2026,Cancelled,Bank Transfer
+1480,166.0,2024-03-19,Delivred,PayPal
+2578,139.0,2025-04-23,Cancelled,Credit Card
+155,923.0,2024-05-06,SHIPPED,PayPal
+2404,526.0,2026-02-09,SHIPPED,CC
+592,,2023-08-18,Pending,cash on delivery
+2605,392.0,2022-12-04,Shipped,Credit Card
+1488,320.0,2023-09-09,Shipped,Credit Card
+379,828.0,2022-04-20,Delivered,Cash on Delivery
+1028,822.0,2022-02-26,Delivered,Bank Transfer
+2487,302.0,2026-11-30,Cancelled,Credit Card
+2385,,03-31-2023,Shipped,PayPal
+1578,759.0,25/05/2025,Delivered,cash on delivery
+67,843.0,December 06 2022,Pending,Credit Card
+119,368.0,2026-01-30,Cancelled ,Credit Card
+3,407.0,03-20-2024,Returned,Credit Card
+1577,585.0,2022-05-19,Delivred,Bank Transfer
+2281,873.0,2025/10/02,Delivered,COD
+2153,964.0,April 21 2024,Pending,Bank Transfer
+2973,837.0,2026-03-07,Shipped,cash on delivery
+412,54.0,2023-12-31,Cancelled ,COD
+2613,652.0,2024-03-29,Cancelled,PayPal
+2484,56.0,2022-01-06,Cancelled,Credit Card
+1394,127.0,2024-06-02,Returned,Bank Transfer
+838,221.0,28/10/2024,Cancelled,PayPal
+250,21.0,2023-05-28,Cancelled,Cash on Delivery
+1410,899.0,2024-08-09,Shipped,null
+1871,731.0,13.04.23,Cancelled,Credit Card
+2375,281.0,2023-07-04,Delivered,Card
+533,148.0,02-22-2026,canceled,Bank Transfer
+1606,502.0,22/08/2022,Delivred,
+272,605.0,2023-01-08,Cancelled,paypal
+344,967.0,2024-12-14,Returned,Bank Transfer
+278,24.0,26.07.26,Pending,Credit Card
+466,111.0,2023-05-26,Shipped,Credit Card
+1330,166.0,2025-11-03,Cancelled,Bank Transfer
+574,679.0,August 08 2025,Delivered,Bank Transfer
+280,352.0,05.01.26,Pending,Card
+368,972.0,"Jun 25, 2022",Cancelled,Credit Card
+23,612.0,2026-11-10,Pending,Credit Card
+760,381.0,2025-04-03,Delivred,PayPal
+706,657.0,2023-07-30,Cancelled,PayPal
+836,373.0,20.05.25,Pending,Bank Transfer
+86,168.0,2026-03-16,Shipped,Bank Transfer
+845,3.0,2022-06-05,canceled,COD
+1975,807.0,2022-07-22,Cancelled,PayPal
+2051,547.0,2025-08-13,Pending,COD
+2961,617.0,05-09-2024,SHIPPED,Credit Card
+2556,329.0,2025-02-24,Returned,Bank Transfer
+1016,,2025-02-12,Cancelled,PayPal
+2911,809.0,2023-09-27,Returned,Credit Card
+1141,246.0,2025-02-06,Shipped,Cash on Delivery
+2272,293.0,21/11/2026,Pending,Cash on Delivery
+2025,410.0,2025-04-13,Shipped,Bank Transfer
+353,255.0,2026/05/01,SHIPPED,PayPal
+2435,684.0,2025-04-08,Delivered,
+1537,657.0,2025/01/04,Returned,COD
+8,360.0,30/12/2024,Pending,Credit Card
+1581,126.0,2025-09-29,Returned,paypal
+2924,658.0,March 14 2024,Delivered,Cash on Delivery
+1979,755.0,2024-02-12,Delivered,COD
+1449,175.0,06-15-2025, Pending,bank transfer
+2017,910.0,2025-05-28,Cancelled,Cash on Delivery
+2275,401.0,2023-09-02, Pending,cash on delivery
+2677,,2022-12-26,Shipped,PayPal
+2769,91.0,2022-05-27,delivered,PayPal
+236,536.0,2025-04-09,Shipped,Cash on Delivery
+1714,787.0,2025-07-15,canceled,PayPal
+1145,223.0,"Jul 29, 2024",Delivered,PayPal
+1562,895.0,2026-08-07,Delivred,Cash on Delivery
+950,929.0,2026-04-21,Delivred,Credit Card
+1851,472.0,2022-02-11,Cancelled,Cash on Delivery
+2096,872.0,2025/01/13,Cancelled,PayPal
+539,43.0,09.11.22,Shipped,Bank Transfer
+2572,387.0,2024-12-14,Delivered,credit card
+1069,53.0,2022-05-22, Pending,Cash on Delivery
+1891,761.0,2022-11-27,Pending,PayPal
+1808,826.0,2024-07-29,Pending,cash on delivery
+2543,339.0,2022-07-11,Shipped,Credit Card
+1339,126.0,2024-05-15,Returned,Bank Transfer
+2354,316.0,03-05-2026, Pending,COD
+2032,396.0,"Nov 09, 2026",canceled,Credit Card
+2757,206.0,January 09 2024,Pending,Credit Card
+2581,854.0,27.07.25,Returned,
+764,947.0,30.07.23,Delivered,Card
+1109,651.0,March 24 2025,delivered,Credit Card
+1247,52.0,2024-11-25,shiped,CC
+1787,956.0,2025-10-01, Pending,Cash on Delivery
+202,912.0,2026-10-19,Shipped,Credit Card
+872,509.0,09.07.24,Pending,PayPal
+2508,49.0,December 05 2026,Cancelled,PayPal
+2114,716.0,2022-03-14,SHIPPED,Bank Transfer
+1614,721.0,2026-03-04,Cancelled ,PayPal
+1222,855.0,2022-01-07,Returned,Bank Transfer
+976,110.0,2025-06-07,Delivered,CC
+889,961.0,August 21 2022,Pending,PayPal
+952,234.0,2026-10-02,delivered,Credit Card
+2192,21.0,2024/06/13,Returned,Card
+1153,,"Oct 27, 2024",Shipped,Bank Transfer
+2955,393.0,2022-03-07,Pending,CC
+2033,505.0,2026-07-12,Pending,credit card
+633,917.0,2026-10-17, Pending,Cash on Delivery
+127,20.0,06-23-2022,Returned,PayPal
+2277,346.0,2025/11/30,canceled,PayPal
+1772,168.0,2024-12-20,SHIPPED,Card
+886,410.0,2023-07-12,Pending,credit card
+1099,108.0,July 25 2022,Delivered,Bank Transfer
+2089,171.0,2025-11-23,Returned,PayPal
+142,38.0,2022-03-01,delivered,PayPal
+1796,389.0,2022-04-14,Delivered,paypal
+816,766.0,2026-09-24,Pending,Credit Card
+1091,920.0,2023-06-18,Returned,Cash on Delivery
+82,914.0,2026-10-13,Returned,paypal
+156,711.0,2025/02/01,Delivered,PayPal
+1041,513.0,02.12.23,Pending,Credit Card
+2037,41.0,November 26 2022,Returned,Credit Card
+2069,733.0,2026-04-25,Returned,Credit Card
+2496,481.0,2023-06-19,Cancelled,COD
+2190,895.0,October 13 2023,SHIPPED,Credit Card
+1669,325.0,02/06/2022,Pending,credit card
+184,49.0,04-23-2023,Delivered,Bank Transfer
+611,692.0,June 07 2026,Cancelled,Credit Card
+618,737.0,2025-01-29,Pending,Bank Transfer
+881,777.0,2022-04-24,Cancelled,Credit Card
+2357,165.0,2026-02-13,Returned,CC
+1229,351.0,2026-07-10,Delivred,Credit Card
+2914,327.0,2023-09-27,Shipped,Cash on Delivery
+319,961.0,05.08.23,Returned,bank transfer
+1746,9.0,March 10 2023,Shipped,Cash on Delivery
+161,248.0,2026-10-01,Shipped,cash on delivery
+1698,266.0,"Jul 24, 2025",SHIPPED,Bank Transfer
+362,819.0,2025/11/22,Shipped,Cash on Delivery
+1076,259.0,2025-11-14,delivered,Cash on Delivery
+1961,569.0,2022-01-23,Delivered,Bank Transfer
+95,969.0,2022-07-10,SHIPPED,paypal
+2782,118.0,2024-03-03,Delivered,Bank Transfer
+2978,361.0,2025-06-11,Shipped,Bank Transfer
+1280,889.0,September 09 2022,Pending,Card
+334,676.0,2026-07-15,Cancelled,PayPal
+2629,403.0,2025-09-06,Cancelled,CC
+459,27.0,2022-01-06,Shipped,CC
+2203,1728.0,"Aug 20, 2026",Shipped,Bank Transfer
+2545,164.0,09.11.22,Pending,Cash on Delivery
+2031,139.0,December 19 2025,Shipped,credit card
+1321,410.0,May 23 2022,Shipped,Bank Transfer
+509,741.0,2025-08-25,Delivered,Cash on Delivery
+1758,510.0,2025-02-09,Cancelled ,PayPal
+448,881.0,2022-09-17,Cancelled,Cash on Delivery
+447,288.0,2022-08-05,Returned,Bank Transfer
+975,450.0,2026-12-03,Shipped,PayPal
+779,839.0,2026-06-10,Shipped,Credit Card
+1045,820.0,2023-09-18,delivered,Card
+2591,217.0,2022-12-24,Shipped,Cash on Delivery
+654,1549.0,2025-04-03,Returned,Credit Card
+347,138.0,2026-09-06,Shipped,COD
+127,20.0,06-23-2022,Returned,PayPal
+2131,,10.12.24,Cancelled ,Bank Transfer
+340,,2024-09-08,delivered,Credit Card
+2727,842.0,2024-04-22,SHIPPED,Bank Transfer
+1089,499.0,2025/04/24,Pending,Cash on Delivery
+1465,334.0,2024-10-29,Cancelled,Bank Transfer
+1019,54.0,24/11/2022,Pending,Cash on Delivery
+1470,728.0,2022/10/30, Pending,Credit Card
+974,783.0,01-05-2026,Delivered,PayPal
+1039,839.0,2024-01-29,Cancelled,Bank Transfer
+2271,612.0,23/02/2022,Delivred,cash on delivery
+2512,942.0,08-08-2026,Delivered,PayPal
+2403,149.0,January 16 2023,Cancelled ,Bank Transfer
+551,507.0,2023-12-04,Pending,Cash on Delivery
+1052,763.0,2025-09-22,Shipped,Bank Transfer
+375,570.0,2024-09-28,shiped,credit card
+2336,584.0,2023-04-28,canceled,cash on delivery
+484,561.0,June 19 2023,Pending,Bank Transfer
+888,862.0,2022/08/23,Returned,Bank Transfer
+401,251.0,2024-04-25,Cancelled,CC
+263,10.0,2023-04-05,Returned,Bank Transfer
+2094,154.0,2022-06-26,Delivered,PayPal
+1850,1530.0,January 23 2024,SHIPPED,Credit Card
+992,136.0,10-30-2025,Shipped,Cash on Delivery
+2222,19.0,2024/03/22,SHIPPED,PayPal
+821,583.0,2023-11-17,Cancelled,Cash on Delivery
+472,387.0,2026-08-06,Returned,bank transfer
+2431,580.0,"Jun 24, 2023",Delivered,Bank Transfer
+944,820.0,2026-04-03,Returned,Bank Transfer
+1592,538.0,2026-07-23,SHIPPED,bank transfer
+451,482.0,2025-04-17,Pending,PayPal
+2983,388.0,2026-05-03,Cancelled,Credit Card
+2837,978.0,2022-06-30,Delivered,Credit Card
+2239,616.0,2022-08-02,Cancelled,Credit Card
+2599,102.0,2026-12-01,Returned,COD
+2126,426.0,2023-04-11,Shipped,paypal
+1312,59.0,2023-07-12,Delivered,Credit Card
+1531,483.0,2022-04-21, Pending,Credit Card
+1439,710.0,23.09.22,Cancelled,Card
+394,136.0,2026-09-17,Cancelled,Cash on Delivery
+2952,275.0,2023-09-08,SHIPPED,PayPal
+2937,136.0,2022/05/27,canceled,Bank Transfer
+1834,887.0,2025/02/14,Pending,PayPal
+676,152.0,2023-02-22,Returned,-
+824,591.0,2022-10-26,Shipped,paypal
+1509,350.0,2025-02-14,Shipped,Cash on Delivery
+1513,,2025-09-21,Delivered,Cash on Delivery
+2387,511.0,2026-02-27,Shipped,Cash on Delivery
+1508,268.0,2027-04-02, Pending,CC
+1767,935.0,02/08/2025,Shipped,COD
+302,880.0,2026-06-10,Cancelled,Bank Transfer
+1151,3.0,October 10 2023,canceled,cash on delivery
+2513,600.0,2023-06-10,Pending,Bank Transfer
+1692,392.0,10.06.22,Pending,cash on delivery
+2326,109.0,"May 15, 2023",Cancelled,Credit Card
+1864,966.0,2024-11-19,Delivered,Credit Card
+480,913.0,10-25-2022,Returned,Credit Card
+1671,185.0,2024/06/15,Pending,Credit Card
+561,290.0,09-06-2024,Shipped,PayPal
+2996,862.0,"Sep 15, 2025",delivered,Bank Transfer
+1895,303.0,2023-08-20,Cancelled,paypal
+2312,81.0,2022-07-27,Returned,Credit Card
+773,613.0,2024-12-02,Cancelled ,Cash on Delivery
+1805,77.0,July 11 2024,Pending,COD
+1946,430.0,2025-01-28,Shipped,Bank Transfer
+1343,376.0,2026-09-08,Shipped,Bank Transfer
+2148,736.0,12.04.22,shiped,CC
+2161,883.0,2026-08-03,Pending,CC
+842,207.0,27/04/2024,Shipped,cash on delivery
+1852,786.0,2026-11-26,Pending,Bank Transfer
+2737,54.0,2025-07-10,Pending,cash on delivery
+1297,737.0,08/08/2026,Cancelled,Bank Transfer
+1210,904.0,02/09/2022,canceled,Cash on Delivery
+2311,597.0,10-29-2023,Cancelled,Card
+2784,553.0,2025/03/23,Pending,Cash on Delivery
+2539,399.0,24/09/2026,Delivred,PayPal
+2461,27.0,2023-03-04,delivered,COD
+718,36.0,2023-08-29,Pending,bank transfer
+41,353.0,2022-07-05, Pending,Cash on Delivery
+2933,537.0,2026-10-13,Cancelled,Bank Transfer
+2200,530.0,2024-02-29,delivered,Cash on Delivery
+12,,09-16-2025,shiped,paypal
+663,606.0,2024-03-09,Shipped,CC
+2687,761.0,2025-09-25,Delivered,bank transfer
+1015,268.0,2023/08/29,Delivered,Bank Transfer
+1101,257.0,2023-06-06,Returned,Bank Transfer
+584,501.0,2026-12-04,SHIPPED,Credit Card
+1721,753.0,2022-05-19,Shipped,Card
+2035,308.0,23/02/2026,delivered,Credit Card
+2690,349.0,2023/09/22,Pending,Bank Transfer
+2682,21.0,2024-10-01,SHIPPED,credit card
+2732,748.0,2026-03-05,Returned,Credit Card
+359,423.0,2022-03-30,Shipped,Bank Transfer
+2712,677.0,2023-10-24,Pending,PayPal
+1941,812.0,2024-07-06,Returned,PayPal
+853,790.0,2023-04-23,Shipped,-
+105,392.0,2024-06-05,Shipped,PayPal
+235,686.0,2026-02-02,Delivered,paypal
+695,538.0,2024-03-31,Cancelled,PayPal
+194,343.0,2025-06-09, Pending,Bank Transfer
+1561,66.0,2026-10-12,Shipped,Credit Card
+617,416.0,2025-04-14,Delivered,COD
+2139,53.0,2022-03-15,Shipped,cash on delivery
+1049,624.0,2023-06-03,Pending,COD
+1056,1835.0,2026-07-31,Delivered,PayPal
+1988,972.0,2025-06-07,Pending,Bank Transfer
+1157,10.0,2026-10-06,Delivered,CC
+514,901.0,2023-06-22,Returned,cash on delivery
+1595,451.0,02-25-2023,Delivered,Cash on Delivery
+634,239.0,2026-01-09,Delivered,bank transfer
+385,712.0,2025-04-10,Shipped,Credit Card
+1543,93.0,2025-10-18,SHIPPED,COD
+2347,129.0,April 27 2023,Returned,Credit Card
+850,312.0,May 06 2026,Returned,cash on delivery
+2339,121.0,2025/01/21,SHIPPED,PayPal
+714,256.0,2024-01-19,Delivred,cash on delivery
+1542,113.0,2024-02-07,Delivered,cash on delivery
+2770,105.0,2023/09/05,Pending,PayPal
+2759,180.0,2025-06-24,Cancelled,bank transfer
+1583,726.0,2024-11-29,Delivered,Bank Transfer
+90,927.0,08-05-2026,Delivered,paypal
+1608,294.0,01-30-2024,Cancelled,cash on delivery
+1183,709.0,2023-08-11,delivered,Bank Transfer
+2626,385.0,2022-08-01,Returned,Bank Transfer
+308,429.0,"Jul 07, 2025",delivered,PayPal
+1311,841.0,02-13-2025,Delivered,Credit Card
+1372,555.0,May 30 2025,Returned,credit card
+1777,303.0,2026-06-17,Delivered,paypal
+1171,354.0,2022-05-05,Shipped,PayPal
+1363,326.0,2025-05-07,Delivered,bank transfer
+743,343.0,01-01-2022,Pending,Cash on Delivery
+1590,698.0,05-27-2022,Delivered,Credit Card
+922,59.0,2026-07-28,Cancelled,Credit Card
+211,359.0,16/10/2023,Pending,PayPal
+2692,27.0,2023-02-28,Cancelled,PayPal
+384,112.0,10-24-2025,Delivered,Credit Card
+691,135.0,2024-07-24,Shipped,PayPal
+709,887.0,2026-03-08,Delivered,Bank Transfer
+403,125.0,2022-05-10,Delivered,COD
+702,900.0,2023-01-04,shiped,bank transfer
+1729,800.0,11/10/2025,Shipped,CC
+999,123.0,2022-10-10,Delivered,bank transfer
+2125,637.0,2026-04-11,Pending,Credit Card
+544,,2025-09-12,canceled,cash on delivery
+1704,401.0,2024-02-15,Returned,PayPal
+1208,761.0,2025-11-19,Delivered,Bank Transfer
+404,120.0,2024-06-12,Cancelled ,Credit Card
+2719,825.0,2025-06-06,Returned,paypal
+1083,341.0,03/10/2023,Returned,Bank Transfer
+2619,244.0,2024-01-18,Returned,Credit Card
+2631,917.0,2024/06/20,Cancelled,bank transfer
+442,622.0,30.06.22,Returned,bank transfer
+1524,252.0,2022-06-27,Cancelled ,N/A
+2708,371.0,2024-09-22, Pending,credit card
+2237,24.0,2023-06-12,Shipped,Bank Transfer
+2447,393.0,2024-06-07,Delivered,Bank Transfer
+2006,118.0,10-23-2025,Pending,PayPal
+1533,648.0,2025-08-28,Pending,Bank Transfer
+559,447.0,2025-08-11,Delivered,bank transfer
+861,7.0,2024/03/13,Pending,Cash on Delivery
+1134,461.0,2023-11-10,Cancelled,Credit Card
+1502,793.0,18.05.24,Delivered,Card
+2879,546.0,31.08.23,canceled,Credit Card
+2020,580.0,2023-01-04,Delivred,Credit Card
+87,841.0,2025-10-24,Delivered,Card
+546,212.0,09-21-2022,Delivered,Cash on Delivery
+2840,620.0,2023-02-16,Cancelled,Credit Card
+463,992.0,03.07.23,Pending,Cash on Delivery
+1971,761.0,2023-03-03,Pending,credit card
+815,630.0,2023-09-01,Cancelled,Bank Transfer
+854,277.0,August 16 2022,Shipped,Cash on Delivery
+2065,25.0,2025-07-31,Cancelled ,bank transfer
+2434,957.0,2026-07-26,Cancelled,Bank Transfer
+1665,720.0,2025-11-16,Cancelled,Bank Transfer
+1006,161.0,2022-09-06,Pending,paypal
+234,793.0,2026-09-24,Delivered,PayPal
+395,130.0,2026/10/12,Cancelled,Credit Card
+1603,225.0,"Jan 31, 2024",Shipped,credit card
+189,745.0,2026-08-31,Returned,COD
+2110,366.0,2023-11-11,Returned,Bank Transfer
+614,687.0,2025-01-24,Shipped,bank transfer
+437,338.0,2026-08-01,Shipped,Cash on Delivery
+164,688.0,2022-04-08,Returned,PayPal
+1849,768.0,2026-04-19,Pending,Bank Transfer
+1219,820.0,June 25 2026,shiped,Bank Transfer
+1200,75.0,December 14 2022,Cancelled,PayPal
+820,581.0,2024-03-05,Pending,Cash on Delivery
+1547,781.0,2025-09-25,Returned,
+515,148.0,2023-01-06,Returned,Bank Transfer
+776,541.0,2025/01/06,Returned,Credit Card
+1469,625.0,2026-02-02,delivered,COD
+2826,57.0,28.09.26,Delivered,Credit Card
+2038,672.0,2022-05-05,Cancelled,PayPal
+487,,2023-12-01,Cancelled,COD
+2691,617.0,2025/12/02,Delivred,Bank Transfer
+793,793.0,"Dec 13, 2024",Shipped,paypal
+2554,693.0,2023-03-14,Delivered,Bank Transfer
+583,942.0,2026-11-01,Returned,Cash on Delivery
+578,10.0,2025-04-02,Delivered,Cash on Delivery
+1412,405.0,"Jun 25, 2022",shiped,Credit Card
+1750,163.0,2026-01-19,Cancelled,
+748,178.0,2024-11-08,Shipped,PayPal
+1919,650.0,15.03.25,Pending,Credit Card
+2247,521.0,June 16 2026,Shipped,PayPal
+1854,870.0,2024-11-02,Delivered,Cash on Delivery
+566,974.0,2025-02-12,Delivred,PayPal
+1853,500.0,2024-06-19,Returned,Card
+2993,961.0,2022-04-22,Cancelled,-
+1935,240.0,2024-08-30,Delivred,Credit Card
+580,713.0,2024-12-13,Shipped,Credit Card
+2960,911.0,2022-04-23,Delivered,PayPal
+1290,156.0,30.01.22,Delivered,PayPal
+1593,234.0,2022-03-10,Pending,Bank Transfer
+803,338.0,03-29-2023,Cancelled,Credit Card
+259,13.0,2023-11-26,Cancelled,Credit Card
+458,101.0,2026-09-17,Cancelled ,Cash on Delivery
+725,941.0,19/09/2022,Shipped,CC
+116,445.0,2025-04-21,Cancelled,Bank Transfer
+1993,263.0,23/08/2025,Cancelled,paypal
+1104,661.0,2023-02-21,Shipped,Credit Card
+2825,936.0,2026-08-29, Pending,Cash on Delivery
+29,769.0,25/10/2026,Delivered,CC
+1298,295.0,08-21-2024,Cancelled,Cash on Delivery
+2391,369.0,10-06-2022,Cancelled,CC
+547,517.0,11-11-2026,Delivred,Credit Card
+1821,637.0,2024-12-23,Shipped,PayPal
+2971,529.0,25.01.25,Pending,Bank Transfer
+418,107.0,01-18-2024,delivered,Credit Card
+47,983.0,05-12-2022,Cancelled,paypal
+310,,2024/04/24,Pending,Credit Card
+878,284.0,2024-10-02,canceled,paypal
+721,372.0,2026/08/04,Shipped,
+2603,660.0,06-27-2023,Shipped,credit card
+1525,867.0,05.01.26,SHIPPED,Cash on Delivery
+2493,426.0,2025-09-06,Pending,Bank Transfer
+1728,939.0,2025-12-07,Returned,Bank Transfer
+947,40.0,August 28 2022,Returned,Credit Card
+2209,727.0,2024-10-31,Pending,PayPal
+2965,730.0,2023-09-08,Returned,Credit Card
+2014,364.0,2022-04-08,shiped,Cash on Delivery
+150,222.0,25.12.24,Shipped,paypal
+1213,585.0,2024-11-05,Delivered,Cash on Delivery
+408,630.0,2023-06-11,Shipped,Bank Transfer
+1829,312.0,"Sep 18, 2023",Returned,credit card
+1748,752.0,2026-01-03,Delivered,PayPal
+1340,166.0,2025-02-24,Pending,CC
+2469,428.0,2026-04-26,Cancelled,PayPal
+1923,547.0,2023-03-23,Pending,cash on delivery
+806,345.0,2026-06-07,Pending,Cash on Delivery
+1454,662.0,2023-12-18,Returned,PayPal
+846,705.0,07-18-2026,Shipped,
+625,694.0,03/05/2026,Returned,COD
+2923,554.0,August 12 2026,SHIPPED,Credit Card
+1951,351.0,2024-09-13,Shipped,PayPal
+2183,178.0,August 04 2023,Pending,cash on delivery
+193,396.0,17/11/2022,Delivered,Bank Transfer
+331,402.0,2023-04-18,Pending,Credit Card
+122,801.0,2026-10-21, Pending,Cash on Delivery
+2919,747.0,2023-10-15,Cancelled ,Credit Card
+1384,939.0,2022-07-22,Pending,PayPal
+312,934.0,2024/10/03,Delivered,Credit Card
+1082,363.0,2026-04-07,Delivered,Bank Transfer
+2839,510.0,2023-01-24,Delivered,Cash on Delivery
+1043,307.0,2022-10-18,Returned,Credit Card
+741,25.0,29.08.25,Shipped,paypal
+1763,891.0,2023-09-03,shiped,bank transfer
+883,707.0,2023-12-22,Cancelled,paypal
+2436,847.0,2023-04-13,Cancelled ,credit card
+2699,602.0,2025-05-19,Shipped,Cash on Delivery
+1404,182.0,2023-05-10, Pending,Credit Card
+2401,868.0,2024-07-11,Cancelled ,CC
+2039,374.0,2022-02-13,Cancelled ,PayPal
+1145,223.0,"Jul 29, 2024",Delivered,PayPal
+18,288.0,2024-05-28,Cancelled,Cash on Delivery
+354,232.0,2024-10-04,canceled,Bank Transfer
+258,930.0,2022-07-01,canceled,Bank Transfer
+1263,464.0,2025-04-29,Returned,Cash on Delivery
+863,447.0,2026/11/07,Shipped,Credit Card
+2514,302.0,2022-10-28,Pending,PayPal
+2830,610.0,2023-04-10,Pending,COD
+1529,490.0,2023-01-12,Pending,paypal
+60,24.0,2022-06-15,Cancelled,Bank Transfer
+1612,678.0,February 16 2022,Returned,paypal
+2594,160.0,2026-10-07,Returned,CC
+2781,625.0,2025-12-18,Pending,bank transfer
+1095,17.0,November 18 2023,Returned,Cash on Delivery
+519,529.0,2022/08/16,Pending,Cash on Delivery
+422,7.0,2024-07-08,Delivred,bank transfer
+1570,776.0,2024-10-13,Delivred,PayPal
+860,758.0,2023-02-19,Delivred,Bank Transfer
+13,122.0,2022-02-02,Delivred,Credit Card
+1896,961.0,2023/03/23,Delivered,Credit Card
+372,,2023-03-16,Returned,
+389,81.0,10/05/2023,Cancelled,Bank Transfer
+2664,658.0,2024-12-13,Returned,Bank Transfer
+420,229.0,2026-09-14,Delivred,Cash on Delivery
+1494,267.0,2025-04-26,Cancelled ,Bank Transfer
+1712,479.0,2022-04-15,Shipped,N/A
+1867,178.0,2026-06-07,Cancelled,paypal
+2748,336.0,02/02/2024,Pending,paypal
+1567,327.0,"Sep 28, 2026",Shipped,COD
+2163,233.0,29.11.25,Returned,Cash on Delivery
+1732,832.0,2022-11-09,Cancelled,Bank Transfer
+938,996.0,2024-05-19,Shipped,credit card
+494,686.0,2022-05-18,Delivered,COD
+2680,481.0,2025-09-12,Shipped,Cash on Delivery
+2894,503.0,2026-07-14,Pending,PayPal
+638,607.0,2025-12-26,Delivered,Bank Transfer
+428,446.0,2022-10-17,Delivered,Bank Transfer
+2334,290.0,2022-04-08,Shipped,credit card
+1308,774.0,2023-05-29,Shipped,PayPal
+2875,703.0,2022-07-03,canceled,COD
+305,645.0,2026-10-28,Shipped,Bank Transfer
+2474,7.0,2025-07-10,Shipped,Credit Card
+909,557.0,2026-01-04,Cancelled ,PayPal
+409,748.0,2024-11-04, Pending,Cash on Delivery
+716,513.0,20.01.26,Delivered,Cash on Delivery
+981,290.0,2022-04-10,Returned,Bank Transfer
+1442,681.0,2026-02-19,Pending,bank transfer
+920,361.0,2024/07/24,Pending,Credit Card
+1307,941.0,20/04/2023,Cancelled ,PayPal
+88,751.0,2025-07-18,Pending,Card
+2579,896.0,2026-11-12,Pending,Bank Transfer
+1649,314.0,2022-12-20,Pending,cash on delivery
+513,302.0,2023-05-23,Returned,Bank Transfer
+110,520.0,"Jul 14, 2026",canceled,paypal
+680,734.0,July 28 2027,Shipped,Cash on Delivery
+1893,551.0,2026-11-18,Shipped,credit card
+1725,211.0,"Sep 01, 2023",Delivered,Bank Transfer
+2425,111.0,2024-08-06, Pending,Bank Transfer
+1966,868.0,2023/06/23,shiped,
+1827,419.0,08-18-2024,Cancelled ,Credit Card
+398,90.0,2022-01-03,Shipped,PayPal
+1274,797.0,2022-11-05,Shipped,cash on delivery
+2649,346.0,2023-03-16,Pending,bank transfer
+2225,536.0,2026-10-10,Shipped,PayPal
+2628,391.0,19/12/2025,Cancelled ,Credit Card
+2016,,2023-11-09,Pending,Bank Transfer
+662,634.0,2022-03-25,SHIPPED,Card
+1185,666.0,2024-05-09,SHIPPED,Cash on Delivery
+2235,338.0,2025-07-31,Pending,Credit Card
+797,872.0,2024-01-10,Shipped,PayPal
+2563,657.0,2023-10-14,Pending,PayPal
+2934,896.0,2025-01-09,Pending,Cash on Delivery
+1695,985.0,01.03.26,Returned,paypal
+738,588.0,2022-08-02,Cancelled ,Bank Transfer
+2298,353.0,2026/03/06,Returned,Credit Card
+2891,824.0,2024-05-03,Pending,COD
+1782,734.0,2025-11-17,Shipped,bank transfer
+1462,758.0,07-31-2022,delivered,Bank Transfer
+2592,786.0,2023-10-19,Shipped,PayPal
+1453,622.0,2024-06-18,Cancelled,Cash on Delivery
+2507,655.0,2023-04-03,Shipped,Cash on Delivery
+2024,55.0,2025-02-04, Pending,Cash on Delivery
+1857,174.0,2025-01-14,Cancelled,PayPal
+679,847.0,2026-11-23,Pending,PayPal
+1982,921.0,"Jun 03, 2025",Pending,credit card
+1558,8.0,23.08.25,Delivered,Bank Transfer
+822,1578.0,2025-07-07,Returned,Bank Transfer
+1926,845.0,2023-12-16,Shipped,credit card
+42,376.0,October 23 2025,SHIPPED,COD
+2702,388.0,02.03.26,Returned,Cash on Delivery
+213,421.0,2022-12-24,Pending,Credit Card
+772,615.0,01-12-2026,Shipped,COD
+323,349.0,09-13-2026,Delivered,Cash on Delivery
+2196,459.0,2023/09/19,Pending,PayPal
+2587,448.0,February 14 2024,Cancelled,PayPal
+931,222.0,2025-01-21,Returned,Cash on Delivery
+979,646.0,"Jul 14, 2026",Pending,bank transfer
+303,134.0,2022-06-13,Shipped,Bank Transfer
+2055,758.0,2022-07-24,Pending,Credit Card
+1936,373.0,March 02 2023,Shipped,CC
+1870,569.0,2026/04/04,Cancelled,CC
+1260,418.0,2025-11-15,Cancelled,Cash on Delivery
+92,399.0,18.04.22,Returned,PayPal
+1044,622.0,2026-08-21,canceled,N/A
+1365,600.0,2026-12-03,shiped,Bank Transfer
+1207,921.0,2022-07-04,Cancelled,Credit Card
+1622,433.0,2023-01-30,Delivered,paypal
+22,419.0,2025-06-03,Pending,bank transfer
+2945,701.0,2023/08/18,canceled,CC
+949,746.0,2023-05-23,Cancelled,PayPal
+1106,157.0,07-23-2022,shiped,Cash on Delivery
+2881,107.0,02/07/2022,Delivred,Bank Transfer
+2472,141.0,2026-09-24,shiped,cash on delivery
+423,699.0,2024-09-30,Cancelled,Cash on Delivery
+2166,494.0,2023-12-09,shiped,Cash on Delivery
+175,151.0,2024-11-22,canceled,Card
+1287,322.0,2025-07-04,Cancelled ,Cash on Delivery
+208,801.0,2025/11/28,Delivred,Credit Card
+499,155.0,2025-10-20,Shipped,credit card
+2135,666.0,2024-02-20,Pending,Cash on Delivery
+71,552.0,2024-03-04,Shipped,
+2905,698.0,2023-09-05,Returned,Card
+635,146.0,May 30 2023,Pending,CC
+1959,212.0,04-27-2023,Pending,Cash on Delivery
+2316,939.0,07-28-2025,Shipped,Credit Card
+2908,347.0,2024/05/30,Cancelled ,Bank Transfer
+2836,563.0,August 06 2025,Delivered,Bank Transfer
+21,831.0,2024/01/18,Pending,Card
+1685,779.0,2026/10/13,shiped,Credit Card
+925,800.0,2025-02-05,Shipped,PayPal
+1038,389.0,2023-08-31,Returned,credit card
+613,591.0,2026-06-27,Cancelled,bank transfer
+1310,159.0,2025-02-25,SHIPPED,Bank Transfer
+1356,5.0,February 16 2026,Delivered,Bank Transfer
+45,815.0,2022-03-20,Returned,Credit Card
+2399,370.0,2025-06-21,Returned,Bank Transfer
+2954,147.0,January 08 2023,SHIPPED,PayPal
+2009,45.0,2023-07-14,Delivered,Cash on Delivery
+2146,259.0,2022-05-06,Delivered,Bank Transfer
+2047,81.0,"Apr 30, 2026",Shipped,cash on delivery
+129,502.0,2024-12-09,Cancelled,Cash on Delivery
+193,396.0,17/11/2022,Delivered,Bank Transfer
+1427,687.0,2022-08-08,Cancelled,PayPal
+1621,370.0,2023-08-01,Pending,Cash on Delivery
+239,382.0,2023-01-06,Delivered,credit card
+2138,232.0,2022-01-09,Shipped,Cash on Delivery
+2658,392.0,2026-04-15,Delivred,Credit Card
+1604,17.0,2024-05-02,Cancelled,CC
+1989,95.0,08.09.24,Delivred,Bank Transfer
+1743,547.0,2023-06-07,Cancelled,Cash on Delivery
+1097,648.0,2026-01-10,Returned,Bank Transfer
+665,,2023/04/27,Shipped,PayPal
+454,32.0,February 11 2026,Shipped,PayPal
+2253,545.0,2022-12-01,Cancelled,Cash on Delivery
+2376,366.0,24.06.22,Cancelled,Cash on Delivery
+687,353.0,05-14-2022,Delivered,Bank Transfer
+1020,265.0,17/06/2024,Cancelled,Cash on Delivery
+1003,871.0,12.04.23,Pending,PayPal
+1846,448.0,2022-01-14,Delivered,PayPal
+1516,551.0,2025-08-04,Shipped,PayPal
+520,808.0,2024-04-13,Cancelled,Bank Transfer
+2142,862.0,2027-11-20,Cancelled,Credit Card
+178,705.0,2022-03-14,Pending,Cash on Delivery
+1918,233.0,2024-09-01,Cancelled,Cash on Delivery
+1250,324.0,14/08/2024,canceled,Credit Card
+204,757.0,2025-10-30,Shipped,PayPal
+2730,591.0,"Nov 29, 2027",SHIPPED,cash on delivery
+1337,23.0,2022-09-10,Returned,Credit Card
+1366,274.0,May 30 2023,delivered,Bank Transfer
+2178,881.0,2023/07/19,Cancelled,Bank Transfer
+1130,646.0,2022-12-01,Delivered,Credit Card
+1713,671.0,2022-02-18,Delivered,Credit Card
+290,164.0,05.09.25,Pending,Credit Card
+2855,678.0,2022-11-19,Cancelled,Cash on Delivery
+48,55.0,2024-09-28,canceled,Bank Transfer
+160,721.0,2026-07-31,canceled,Bank Transfer
+1521,327.0,2025-09-23,Delivered,PayPal
+2786,286.0,22.10.23,Cancelled,Credit Card
+2703,999.0,2026/02/09,Delivered,PayPal
+2838,268.0,2024-10-27,Pending,COD
+933,166.0,2023-10-12,Cancelled,Cash on Delivery
+1196,817.0,10.01.24,Shipped,Cash on Delivery
+1018,297.0,2024/10/29,Returned,Cash on Delivery
+1924,494.0,2026-07-07,Delivered,cash on delivery
+68,807.0,2024-02-20,Delivered,bank transfer
+1387,951.0,2025-04-22,Cancelled,Cash on Delivery
+1133,599.0,2022-09-22,Delivred,CC
+2745,547.0,06-17-2026,Shipped,PayPal
+1998,274.0,2022-10-25,Delivered,Cash on Delivery
+1059,741.0,11.11.25,Cancelled,Card
+2120,619.0,2025-07-26,Returned,Cash on Delivery
+1598,285.0,2024-06-15,Delivered,CC
+1415,738.0,2024-03-18, Pending,Cash on Delivery
+2876,455.0,December 14 2023,Cancelled,credit card
+2922,384.0,2022-11-17,Shipped,credit card
+2510,469.0,September 06 2025,Shipped,Cash on Delivery
+406,144.0,2024-12-28,Cancelled,Cash on Delivery
+2988,473.0,2024-05-13,Cancelled ,credit card
+1304,841.0,2024-11-05,shiped,Credit Card
+286,795.0,2022-09-27,Cancelled,paypal
+707,820.0,2025-10-26,Returned,Cash on Delivery
+946,87.0,2025-03-21,Shipped,paypal
+2966,860.0,2026-07-14,Cancelled,bank transfer
+2015,,2026-04-04,Shipped,Cash on Delivery
+1697,135.0,2025-05-22,shiped,paypal
+1040,837.0,2024-06-05,Cancelled,cash on delivery
+1184,252.0,2026-08-24,shiped,PayPal
+2365,746.0,2022-06-18,Cancelled,Bank Transfer
+2168,306.0,2024-07-23,Shipped,Credit Card
+1154,316.0,2022-04-08,Cancelled,COD
+2465,546.0,"Dec 23, 2022",Delivered,Cash on Delivery
+2653,572.0,2022-08-05,Returned,Bank Transfer
+2402,107.0,15.11.22,Pending,PayPal
+667,441.0,2025-04-08,delivered,credit card
+252,103.0,2025-01-20,Cancelled,credit card
+2195,737.0,2024/07/14,Cancelled ,Cash on Delivery
+1546,66.0,2025-11-16,Pending,PayPal
+1693,158.0,2023-04-08,Cancelled,Credit Card
+906,151.0,25.06.26,Pending,Credit Card
+1986,613.0,August 24 2022,Returned,-
+1099,108.0,July 25 2022,Delivered,Bank Transfer
+1194,576.0,2026-02-13,Returned,Credit Card
+545,608.0,2023-07-26,Delivred,paypal
+1914,892.0,2026-11-07,Cancelled,
+298,586.0,September 02 2022,Shipped,bank transfer
+2872,912.0,2026-05-28,canceled,Card
+2322,977.0,2022-04-14, Pending,Credit Card
+1908,595.0,2023/12/31,Shipped,null
+2695,314.0,2025-11-18, Pending,PayPal
+2232,81.0,2026-06-05,shiped,Bank Transfer
+1653,102.0,2022-06-01,Cancelled,Cash on Delivery
+706,657.0,2023-07-30,Cancelled,PayPal
+1225,235.0,01-14-2026,Shipped,Card
+673,395.0,2025-09-01,Returned,COD
+1683,868.0,10-25-2024,Pending,cash on delivery
+2274,446.0,2025-08-30,shiped,credit card
+1861,190.0,2024-02-04,delivered,bank transfer
+1826,812.0,2025-03-09,Shipped,PayPal
+868,651.0,2025-05-02,Delivered,Cash on Delivery
+2360,814.0,2022-12-16,Delivered,Card
+848,596.0,2022-10-25,SHIPPED,COD
+1092,944.0,2025-01-07,Cancelled,Credit Card
+1266,893.0,2023-06-30,Cancelled,Bank Transfer
+1444,492.0,2026-02-24,Delivered,PayPal
+2673,980.0,2024/06/28,Cancelled,Credit Card
+139,603.0,"Mar 08, 2022",Cancelled,PayPal
+326,366.0,2026-10-26,Pending,Credit Card
+554,956.0,2024-07-17,Returned,Card
+2483,295.0,2024-05-16,canceled,Credit Card
+2228,804.0,2023-09-14,Cancelled,Bank Transfer
+2574,967.0,2023-10-15,shiped,paypal
+1279,668.0,2024-08-19,Shipped,Credit Card
+253,945.0,2025-05-10,Pending,Bank Transfer
+1434,943.0,2025-06-01,Returned,Card
+1972,87.0,2023-07-17,Cancelled,Credit Card
+1539,359.0,2025-07-31,Pending,Bank Transfer
+1000,977.0,2024-12-04,Cancelled,PayPal
+1418,257.0,2026-05-31,Pending,Bank Transfer
+2564,186.0,January 11 2026,Delivered,Card
+1164,726.0,14.07.23,Shipped,Bank Transfer
+728,880.0,14.01.22,Pending,Credit Card
+2646,501.0,2023-02-27,Pending,Credit Card
+1574,369.0,January 14 2024,Pending,credit card
+2999,445.0,2024-03-06,Delivered,bank transfer
+2612,817.0,December 08 2023,Shipped,credit card
+1928,910.0,"Apr 03, 2023",Pending,Credit Card
+183,574.0,2026/01/10,Delivered,Card
+2107,38.0,26.08.26,Delivered,PayPal
+1035,821.0,"Sep 18, 2026",Delivered,bank transfer
+790,539.0,2022-11-04,Pending,Card
+358,532.0,2022/03/31,Shipped,Credit Card
+942,764.0,2023-09-14,Shipped,Cash on Delivery
+173,32.0,2025-08-14,Pending,Cash on Delivery
+2772,80.0,2024/11/25,Delivered,PayPal
+594,141.0,2026/05/08,Returned,PayPal
+470,787.0,2026-07-01,Cancelled ,COD
+2860,297.0,01/04/2025,Cancelled,Cash on Delivery
+2157,502.0,05-18-2026,Returned,Bank Transfer
+2895,472.0,2023-12-17,Shipped,Card
+2481,357.0,2025-08-14,canceled,PayPal
+1648,24.0,2024-05-17,Shipped,Bank Transfer
+2184,76.0,03-24-2022,shiped,Credit Card
+165,417.0,2025-12-20,Pending,paypal
+1485,157.0,"Aug 22, 2022",Delivred,PayPal
+2729,149.0,2023-10-06,Returned,Bank Transfer
+251,345.0,2022-08-23,Delivered,PayPal
+1085,951.0,04-25-2026,Pending,paypal
+2709,242.0,2023-07-27,Cancelled,PayPal
+400,691.0,2022-05-31,Cancelled,Bank Transfer
+802,866.0,2024/06/12,Cancelled,Bank Transfer
+1969,38.0,08-16-2023,Returned,PayPal
+1560,31.0,2023-10-14,Cancelled,credit card
+2600,217.0,14/05/2023,canceled,Bank Transfer
+29,769.0,25/10/2026,Delivered,CC
+642,270.0,2022-09-29,Returned,paypal
+927,676.0,2022-08-13,Delivered,Bank Transfer
+274,480.0,2025-09-01,Shipped,Bank Transfer
+1061,94.0,2022-01-30,Returned,PayPal
+452,923.0,02/06/2023,Delivered,Cash on Delivery
+1957,641.0,2025-06-05,Cancelled ,PayPal
+2380,415.0,2024-09-19,Pending,Cash on Delivery
+1932,81.0,2023-02-04,SHIPPED,Cash on Delivery
+1825,929.0,2023-08-25,Delivered,Bank Transfer
+2460,468.0,"Jun 07, 2025",Returned,Cash on Delivery
+380,321.0,2023-09-27,Delivered,Credit Card
+536,178.0,2025-08-24,Cancelled,Credit Card
+1762,966.0,15.01.26,Pending,Cash on Delivery
+1575,220.0,"Jun 19, 2022",Returned,Bank Transfer
+1841,370.0,2023/06/25,Delivered,
+352,243.0,2024-09-06,Delivered,Card
+294,825.0,2022-01-28,Shipped,Cash on Delivery
+2437,65.0,17/11/2024,Pending,bank transfer
+1169,315.0,2024-03-15,Shipped,credit card
+1116,754.0,2023-01-18,Delivered,Credit Card
+2392,323.0,03/05/2023,Returned,Card
+2072,727.0,2022-03-31,Returned,CC
+2530,788.0,2022/09/19,Shipped,CC
+2504,996.0,2026-11-18,Cancelled ,Cash on Delivery
+91,586.0,2024-01-04,Returned,CC
+960,265.0,28/04/2024,Returned,Credit Card
+1,,2026-02-01,Shipped,Bank Transfer
+1646,703.0,2024-08-21,Shipped,PayPal
+683,728.0,2023-04-17,Shipped,CC
+382,96.0,2023-08-25,Returned,PayPal
+2562,176.0,08-05-2022,Returned,PayPal
+2649,346.0,2023-03-16,Pending,bank transfer
+1492,537.0,2023-04-28,Shipped,bank transfer
+2219,559.0,2026/08/20,delivered,CC
+1252,865.0,2025-03-18,Returned,Credit Card
+627,232.0,2022-09-14,Pending,PayPal
+916,188.0,2023-08-16,Returned,Cash on Delivery
+705,905.0,2026-12-04,Shipped,PayPal
+2359,533.0,"Oct 03, 2025",Pending,
+619,777.0,December 20 2024,delivered,bank transfer
+1645,279.0,2022-01-07,canceled,Cash on Delivery
+1510,962.0,09/11/2025,Pending,CC
+1422,813.0,03-16-2026,Shipped,Bank Transfer
+320,753.0,2024/01/15,SHIPPED,Cash on Delivery
+224,531.0,2024-10-19,Delivered,credit card
+214,970.0,05-09-2023,Cancelled,Credit Card
+573,158.0,27/10/2026,Shipped,credit card
+78,128.0,2025-01-23,Pending,Credit Card
+2948,592.0,2024-07-17,Cancelled,credit card
+1413,408.0,2025-07-19,Returned,bank transfer
+440,847.0,2022-12-31,Pending,PayPal
+2258,576.0,2024-08-17,Cancelled,Card
+343,262.0,05.08.23,Pending,PayPal
+1033,281.0,02/11/2024,Returned,Bank Transfer
+2088,714.0,30/03/2025,Shipped,Cash on Delivery
+283,374.0,2022-03-03,Returned,Bank Transfer
+1859,747.0,2025/04/28,Delivered,COD
+491,535.0,2025/12/09,Cancelled,Credit Card
+2518,907.0,15/04/2023,Returned,credit card
+2678,250.0,"Jan 20, 2026",Shipped,PayPal
+932,882.0,2024-06-26,Shipped,Credit Card
+1921,455.0,2025-11-24,Delivered,Credit Card
+686,903.0,2024-03-03,Returned,cash on delivery
+682,173.0,2025-02-09,delivered,Cash on Delivery
+255,1808.0,2023-04-20,Returned,Cash on Delivery
+2327,251.0,2024-01-14, Pending,CC
+2248,541.0,2024-07-09,Delivered,Credit Card
+1875,589.0,18/07/2022,Shipped,Credit Card
+2541,655.0,2022-07-06,Pending,Bank Transfer
+1223,678.0,2023-11-17,Delivered,Credit Card
+296,78.0,2025-09-21,Cancelled ,Credit Card
+710,319.0,2024-04-16,Cancelled,PayPal
+2060,713.0,2024-03-25,Delivered,Credit Card
+641,149.0,2024-07-11,Cancelled,PayPal
+1868,230.0,2022/05/29, Pending,cash on delivery
+1334,503.0,2025-07-01,Shipped,bank transfer
+2446,721.0,2024-07-18,delivered,Cash on Delivery
+1737,957.0,2022-12-23,Returned,N/A
+1839,140.0,2026/07/17,Shipped,Bank Transfer
+2197,197.0,09.11.23,Shipped,Bank Transfer
+2008,255.0,2024-11-03,Delivered,Card
+2307,705.0,"Dec 28, 2023",Returned,CC
+2242,504.0,2025-12-21,shiped,Cash on Delivery
+2701,810.0,2023-12-09,shiped,Credit Card
+1352,280.0,"Sep 16, 2022",Cancelled,Cash on Delivery
+1511,644.0,"Oct 17, 2022",Returned,Credit Card
+1602,140.0,2024-12-31,Shipped,Bank Transfer
+190,821.0,2024-09-09,Returned,Cash on Delivery
+2470,332.0,2024/09/22,Pending,Credit Card
+1373,198.0,29/12/2025,Delivered,Credit Card
+1296,19.0,2024-06-24,shiped,Credit Card
+556,728.0,November 02 2022,Cancelled ,PayPal
+2765,378.0,2024/11/18,Delivered,Credit Card
+1111,803.0,2026-05-13, Pending,PayPal
+1189,713.0,2024-01-04,delivered,paypal
+1892,907.0,2022-11-23,Pending,Bank Transfer
+1121,954.0,March 04 2023,shiped,paypal
+698,964.0,2025-01-28,Cancelled,Credit Card
+1218,212.0,2023-12-24,Pending,paypal
+1886,29.0,04.09.23,Delivered,cash on delivery
+988,650.0,12-23-2024,Returned,Cash on Delivery
+327,156.0,"Aug 02, 2026",Delivered,paypal
+1597,460.0,2023-09-10,Shipped,Cash on Delivery
+1180,623.0,2024/02/08,Delivered,Bank Transfer
+1708,837.0,14/02/2023,Delivered,Bank Transfer
+1555,270.0,2023-08-23,Pending,Bank Transfer
+2155,71.0,08.01.22,delivered,Cash on Delivery
+668,46.0,2023-05-02,Pending,Bank Transfer
+874,863.0,2023-02-14,Returned,COD
+57,242.0,April 28 2026,shiped,Credit Card
+1054,618.0,2024-08-21,Cancelled,PayPal
+1503,90.0,13/11/2023,Cancelled,cash on delivery
+2913,190.0,2025-09-20,canceled,Credit Card
+17,738.0,2024-10-06,Pending,cash on delivery
+1435,10.0,September 18 2022,Shipped,Bank Transfer
+2296,624.0,"Jul 17, 2025",Cancelled,null
+2124,21.0,11-28-2025,Returned,PayPal
+135,508.0,"Oct 25, 2026",Pending,PayPal
+2,163.0,2024-06-04,Delivered,Cash on Delivery
+438,227.0,2024-06-30,Delivered,cash on delivery
+2882,5.0,2022-08-06,Pending,PayPal
+2505,169.0,16/04/2026,Shipped,Credit Card
+2864,701.0,2026-07-15,Returned,Credit Card
+2739,488.0,2023-05-25,Pending,CC
+1346,264.0,2022-11-20, Pending,credit card
+568,197.0,2025-02-24,SHIPPED,COD
+1192,30.0,10-21-2022,Cancelled,COD
+2951,56.0,2022-10-29,Pending,Bank Transfer
+1087,492.0,2025-07-22,Shipped,COD
+426,11.0,10-03-2022,Returned,bank transfer
+1114,745.0,2025-07-08,SHIPPED,COD
+2859,178.0,18/11/2024,Shipped,Cash on Delivery
+2353,296.0,December 29 2023,Shipped,PayPal
+1181,23.0,11-12-2024,Delivred,paypal
+1466,436.0,2025-04-19,Returned,Bank Transfer
+1699,201.0,2026-08-25,Delivered,Credit Card
+1536,115.0,October 05 2025,Pending,PayPal
+1008,118.0,07-01-2024,shiped,Credit Card
+2936,415.0,April 30 2026,Pending,PayPal
+1155,605.0,2026-01-25,Cancelled,COD
+111,568.0,12/02/2022,Pending,Card
+2935,339.0,2022-03-04,Pending,Cash on Delivery
+2308,23.0,"Dec 16, 2023",delivered,Credit Card
+871,901.0,2024-12-11,Delivered,Credit Card
+1498,374.0,20.02.24,Shipped,Cash on Delivery
+1138,898.0,17.03.23,Delivered,null
+866,804.0,2023-07-23,Returned,credit card
+768,903.0,03-04-2025,Delivered,PayPal
+1954,187.0,2026-10-02,Delivred,Cash on Delivery
+2915,1000.0,2022-03-28,Returned,Bank Transfer
+1205,602.0,"Jul 01, 2026",Pending,Bank Transfer
+180,399.0,04-18-2022,Delivered,Credit Card
+2927,991.0,2024-10-31,Returned,Credit Card
+1122,799.0,2025-09-23,Delivered,PayPal
+1779,515.0,2023-12-30,Delivered,Cash on Delivery
+1962,911.0,2023-10-07,Pending,paypal
+2823,562.0,29.07.22,Pending,Credit Card
+864,70.0,2026-09-26,Delivred,Card
+2822,346.0,2023-01-16,Returned,Credit Card
+1617,819.0,16/02/2026, Pending,Credit Card
+346,255.0,2022-07-03,Shipped,
+2414,12.0,2023-05-09,Shipped,Credit Card
+1275,348.0,04.11.26,Shipped,Credit Card
+1320,707.0,2024-05-07,Shipped,Credit Card
+51,281.0,01-22-2022,Cancelled,Cash on Delivery
+969,801.0,March 07 2023,Shipped,Card
+121,377.0,2025-08-03,Pending,Credit Card
+1317,60.0,2026-10-10,delivered,Credit Card
+2366,928.0,28/11/2026,Delivered,Cash on Delivery
+1968,52.0,2026-05-20,Returned,PayPal
+2268,945.0,"Feb 17, 2026",Shipped,COD
+1393,902.0,2023-08-01,SHIPPED,CC
+1217,372.0,04-09-2023,delivered,PayPal
+844,322.0,2022-01-16,Cancelled,Credit Card
+2328,142.0,14/05/2022, Pending,PayPal
+1286,95.0,2026-05-16,Shipped,Bank Transfer
+1995,809.0,2022-11-30,Pending,bank transfer
+479,287.0,2026/05/16,Returned,Bank Transfer
+2968,542.0,17/11/2024,Delivered,cash on delivery
+1571,385.0,2025-02-15,Pending,bank transfer
+75,84.0,15.12.22,SHIPPED,paypal
+1211,268.0,2022-06-02,Delivered,Credit Card
+575,,2023-01-20,Shipped,COD
+1457,489.0,05-01-2023, Pending,Bank Transfer
+1804,270.0,2025-02-06,Shipped,Bank Transfer
+1036,217.0,October 11 2022,Returned,Card
+1790,994.0,2025-06-24,Cancelled,Credit Card
+1876,889.0,2022-11-16,Cancelled ,Credit Card
+964,453.0,2026-12-04,Pending,Cash on Delivery
+655,213.0,08.03.26,Returned,Cash on Delivery
+1021,70.0,2026-09-13,Cancelled,Cash on Delivery
+2337,115.0,2022-06-02,Cancelled,PayPal
+1234,582.0,2025-09-06,Delivered,Cash on Delivery
+2310,112.0,04-28-2026,Returned,Credit Card
+1204,508.0,12-06-2025,delivered,N/A
+902,933.0,28/10/2024,Shipped,PayPal
+441,374.0,2023-01-06,Cancelled,Bank Transfer
+984,23.0,"Jun 05, 2023",Pending,Bank Transfer
+1881,998.0,2023-10-02,Delivered,Credit Card
+206,328.0,2022-07-02,Shipped,PayPal
+2105,485.0,2022-11-23,Cancelled,Credit Card
+1409,433.0,2025-10-13,Pending,paypal
+501,960.0,2025-06-08,Cancelled,Bank Transfer
+2062,956.0,2024-06-26,Shipped,CC
+532,130.0,2026-11-23,canceled,PayPal
+742,696.0,2026-10-06,delivered,CC
+2517,164.0,2025-12-11,Cancelled,cash on delivery
+2725,932.0,01/03/2025,delivered,PayPal
+1335,640.0,February 22 2022,Returned,PayPal
+590,410.0,February 15 2022,Cancelled,PayPal
+2286,155.0,2025-06-13,Returned,Credit Card
+1905,434.0,26/12/2023,Cancelled,cash on delivery
+1451,134.0,2022-02-24,Cancelled,credit card
+1174,768.0,2022-06-05,Returned,Bank Transfer
+606,652.0,July 07 2024,shiped,Card
+2938,545.0,2026-02-07,Delivered,PayPal
+176,187.0,2024-05-07,Pending,Bank Transfer
+1214,166.0,2022/04/15,Shipped,cash on delivery
+1784,215.0,01-31-2026,delivered,Cash on Delivery
+1481,359.0,2024-07-08,Pending,-
+2819,803.0,28.05.22,Shipped,PayPal
+413,480.0,2024-04-24,Delivered,CC
+1391,19.0,2024-07-19,SHIPPED,PayPal
+1342,611.0,2023-02-04,Pending,Bank Transfer
+2078,289.0,24.02.27,Delivred,Credit Card
+2519,611.0,2026-05-11,Pending,CC
+2201,56.0,2026-06-11,Shipped,Card
+2912,1699.0,2022-12-29,Shipped,Bank Transfer
+2492,374.0,2022-11-24,Returned,Cash on Delivery
+2817,738.0,24/08/2026,Pending,
+349,426.0,2023-08-03,delivered,bank transfer
+2560,557.0,2024-06-18,Pending,Credit Card
+2367,595.0,2023-03-02,Shipped,COD
+884,36.0,2023-01-21,Pending,Cash on Delivery
+2898,889.0,2028/01/04,Shipped,credit card
+2947,255.0,2024-11-16,Returned,Bank Transfer
+2323,345.0,2023-10-01,Shipped,PayPal
+265,811.0,2026-08-25,Cancelled,PayPal
+2340,959.0,2024-03-31,Delivred,PayPal
+2841,895.0,2023-06-20,Delivred,Bank Transfer
+1624,580.0,16/02/2022,Delivered,PayPal
+2635,,2024-07-24,Cancelled,Credit Card
+1179,290.0,2025-03-01,Returned,Cash on Delivery
+2098,566.0,2024/11/24,Cancelled,Credit Card
+2071,658.0,December 28 2025,shiped,PayPal
+1563,706.0,2025-09-15,Pending,Bank Transfer
+882,209.0,September 15 2022,Pending,bank transfer
+1431,759.0,2026-04-17,Cancelled,Cash on Delivery
+1283,326.0,2024-12-21,shiped,CC
+2276,876.0,2024-01-09,Shipped,
+2034,25.0,2022-10-31,Delivred,CC
+2758,1748.0,"Nov 03, 2024",Returned,Bank Transfer
+2156,132.0,2023-01-20,Cancelled,Cash on Delivery
+1389,826.0,2023/11/29,Cancelled ,PayPal
+1681,725.0,2023-11-03,Cancelled,CC
+561,290.0,09-06-2024,Shipped,PayPal
+1549,90.0,04/06/2024,delivered,CC
+2079,395.0,2023-11-24,canceled,COD
+11,749.0,2023/11/28,Delivered,Cash on Delivery
+1629,792.0,2022-06-30,Shipped,bank transfer
+439,547.0,2027-11-04,Cancelled,Card
+1367,164.0,"Jul 05, 2023",Delivered,Bank Transfer
+972,168.0,2024-05-18,Shipped,PayPal
+711,485.0,2023-08-02,Cancelled,bank transfer
+1483,845.0,2024-12-27,Delivered,PayPal
+2417,609.0,2022/10/16,Returned,paypal
+670,617.0,2023-03-20,Cancelled,Card
+1193,109.0,2022/09/10,Shipped,COD
+126,295.0,2026-04-03,Cancelled,paypal
+2306,25.0,23/08/2024,Returned,Bank Transfer
+2722,880.0,2025-06-19,Pending,Cash on Delivery
+1927,525.0,2025-04-28,Delivered,Card
+1338,1530.0,09.03.26,Delivered,Card
+2012,245.0,2023-04-21,Shipped,PayPal
+1060,218.0,12-24-2023,Cancelled,CC
+199,711.0,2022-06-19,Pending,CC
+629,41.0,2023-04-11,Shipped,COD
+410,437.0,2025/05/24,Delivered,PayPal
+2794,262.0,04/01/2024,delivered,
+1741,1563.0,2022-03-26,Delivered,PayPal
+2489,588.0,2024-01-28,Cancelled,Bank Transfer
+1199,837.0,2023-08-24,Shipped,
+2814,623.0,"Nov 11, 2023",Shipped,paypal
+1202,309.0,2022-03-31,Cancelled,PayPal
+1300,820.0,2022-02-01,Pending,CC
+2903,431.0,12-22-2024,Cancelled,bank transfer
+14,832.0,2022-12-20,Pending,Bank Transfer
+352,243.0,2024-09-06,Delivered,Card
+2670,,2024-06-26,shiped,cash on delivery
+657,508.0,2024-04-29,Pending,
+537,339.0,2024-12-22,SHIPPED,Cash on Delivery
+968,203.0,2022-11-13,Pending,Card
+2637,690.0,2024-11-21,Delivered,Bank Transfer
+1666,247.0,2025-09-25,Delivered,Bank Transfer
+1663,460.0,07.10.22,Delivered,PayPal
+2448,651.0,2022-08-21,Returned,Credit Card
+2212,517.0,2023-09-28,Returned,credit card
+1136,673.0,2026/11/01,Returned,Cash on Delivery
+1594,787.0,13/01/2026,delivered,PayPal
+1459,505.0,2025-10-01,SHIPPED,Credit Card
+483,712.0,31.07.26,canceled,PayPal
+1245,501.0,2023-10-13,SHIPPED,cash on delivery
+2490,31.0,2025-10-28,Pending,Card
+2179,168.0,08.07.25,Delivered,Credit Card
+2962,976.0,2024-10-23,Shipped,Credit Card
+694,771.0,2022-06-25,delivered,PayPal
+2650,177.0,2026-11-14,Shipped,Credit Card
+2074,653.0,05-20-2026,Returned,Bank Transfer
+2121,428.0,2025-07-18,Cancelled,Bank Transfer
+2488,561.0,2023-10-27,Pending,Credit Card
+1540,14.0,2024-10-20,Delivered,Credit Card
+1579,37.0,2026-01-16,Cancelled,COD
+2061,86.0,2023/03/18,SHIPPED,Credit Card
+1472,821.0,2025-02-07,Returned,Credit Card
+2776,654.0,05.05.23,SHIPPED,Cash on Delivery
+2501,497.0,2025-06-16,Shipped,Cash on Delivery
+2257,267.0,2024-03-25,Returned,Credit Card
+2352,265.0,2024-01-20,Pending,Credit Card
+1601,798.0,September 29 2025,Returned,Credit Card
+1534,734.0,12-20-2024,Returned,cash on delivery
+1907,944.0,2026-03-06,Pending,Card
+2389,684.0,2022/06/04,Delivered,Credit Card
+812,35.0,07/06/2026, Pending,Cash on Delivery
+1371,916.0,2022-08-14,Cancelled ,null
+154,98.0,February 21 2023,SHIPPED,PayPal
+1329,113.0,2024/10/14,Shipped,Card
+43,380.0,2024-08-13, Pending,credit card
+1241,925.0,2023-04-03,Returned,credit card
+1419,212.0,2022-01-19,Delivered,COD
+879,604.0,2026-03-08,Shipped,Cash on Delivery
+1950,726.0,2023-05-21,Delivered,PayPal
+2606,253.0,2022/05/06,Cancelled,PayPal
+1484,542.0,2023-03-09,Cancelled,Credit Card
+360,301.0,2024/09/22,Shipped,PayPal
+56,288.0,25/07/2022,canceled,Cash on Delivery
+880,85.0,31/07/2024,Returned,Bank Transfer
+1319,595.0,18.01.24,Pending,Bank Transfer
+27,142.0,12-21-2023,Delivered,
+681,666.0,2022-05-02,Delivered,Bank Transfer
+1239,946.0,17.05.26,Delivred,Card
+1514,482.0,2023-05-22,Delivred,Bank Transfer
+136,363.0,2024-07-02,Delivered,Cash on Delivery
+1535,157.0,20.08.26,Shipped,PayPal
+2259,554.0,2026-01-20,Pending,Cash on Delivery
+1378,637.0,February 20 2025,Returned,CC
+2827,663.0,13.04.26, Pending,credit card
+2104,,August 25 2025,Cancelled,cash on delivery
+1001,509.0,01/01/2024,Delivered,Cash on Delivery
+1863,393.0,2022/05/31,Returned,Credit Card
+2265,414.0,2026-02-25,Delivered,paypal
+1065,13.0,July 17 2022,Shipped,Cash on Delivery
+397,73.0,"Jul 30, 2024",Returned,Credit Card
+2977,870.0,2026-09-08,Returned,Card
+54,696.0,2025-07-04,shiped,Credit Card
+2294,588.0,2025-07-23,Delivered,Credit Card
+179,573.0,2024-11-07,Pending,Cash on Delivery
+508,839.0,2023-05-13,Cancelled ,Card
+301,662.0,2023-08-02,Cancelled,Bank Transfer
+1553,694.0,2022/12/01,Returned,Credit Card
+1664,862.0,2023-02-10,Pending,PayPal
+2685,447.0,2026/04/27,Cancelled,Bank Transfer
+1002,465.0,2025-09-24,canceled,CC
+79,548.0,2022-01-20,Pending,Cash on Delivery
+996,955.0,2026-01-10,Cancelled,PayPal
+727,750.0,2026-02-20,Returned,Bank Transfer
+229,377.0,2026-06-18,Cancelled,CC
+819,453.0,August 26 2025,Cancelled,PayPal
+1398,765.0,10-19-2022,Shipped,CC
+989,806.0,2025-04-26,Pending,PayPal
+30,,2026-11-15,Pending,COD
+1658,928.0,2024-06-09,delivered,Credit Card
+562,9.0,2025-05-02,shiped,Cash on Delivery
+226,37.0,2024-07-31,Cancelled,Cash on Delivery
+6,760.0,October 12 2023,Pending,COD
+1228,257.0,2022-09-16,Cancelled,Credit Card
+445,988.0,August 27 2022,Cancelled,paypal
+33,332.0,2024-09-03,Pending,Cash on Delivery
+966,296.0,"May 22, 2023",Pending,Card
+1682,615.0,2026-06-25,Cancelled,Bank Transfer
+894,303.0,2024/02/28,Pending,Credit Card
+669,729.0,2022-05-24,shiped,Credit Card
+2211,716.0,2025-07-25,Cancelled,Credit Card
+1359,388.0,2024-06-27,Returned,PayPal
+1407,298.0,2023-11-03,Delivered,paypal
+2601,591.0,2024-02-10,Pending,COD
+1397,812.0,2025-01-23,Pending,Cash on Delivery
+152,621.0,2022-07-31,Shipped,Cash on Delivery
+2721,529.0,2022-05-25, Pending,null
+223,501.0,"Jul 10, 2026", Pending,PayPal
+2536,39.0,2025-03-14,Returned,credit card
+703,750.0,November 08 2023, Pending,null
+1667,519.0,2023-06-11,Delivered,credit card
+2718,243.0,22.01.22,Delivered,Bank Transfer
+1445,1771.0,2022-01-22,Cancelled,Bank Transfer
+855,943.0,2026-08-06,Returned,Credit Card
+1833,399.0,2024-09-03,Pending,credit card
+1587,632.0,2023-12-03,Returned,Card
+1526,319.0,2024-10-09, Pending,Card
+114,46.0,2022-09-13,shiped,PayPal
+2097,529.0,2026-02-21,delivered,Cash on Delivery
+2338,424.0,2022/03/23,Returned,Credit Card
+1101,257.0,2023-06-06,Returned,Bank Transfer
+207,657.0,2023/08/14,Delivered,PayPal
+2806,662.0,2025-07-09,Cancelled,credit card
+1148,388.0,2022/08/13,Delivred,COD
+1822,192.0,2023-04-25,Cancelled ,PayPal
+1411,736.0,"Feb 17, 2022",shiped,Bank Transfer
+890,315.0,July 22 2025,Shipped,cash on delivery
+1271,471.0,2026-02-16,Delivered,Credit Card
+900,901.0,2022-08-27,Cancelled,Credit Card
+833,51.0,07-05-2025,Returned,Bank Transfer
+1246,6.0,02.03.26,Returned,Cash on Delivery
+2909,984.0,2024/01/24,canceled,COD
+1242,777.0,2025-06-19,Shipped,Credit Card
+1983,371.0,2023-12-05,Delivered,PayPal
+870,749.0,2025-10-04, Pending,COD
+1660,662.0,2022-11-12,Shipped,Cash on Delivery
+674,742.0,02/12/2026,Returned,paypal
+2457,371.0,23/01/2026,delivered,PayPal
+1375,985.0,April 29 2023,Pending,Cash on Delivery
+1677,565.0,November 20 2022,Pending,credit card
+2648,253.0,2024/05/16,Pending,Bank Transfer
+140,154.0,2023/08/18,Pending,Bank Transfer
+490,383.0,2023-07-08,canceled,PayPal
+914,813.0,11-10-2025,Pending,Credit Card
+1616,682.0,2024/09/18,Delivered,COD
+1672,379.0,10/05/2022,Returned,Bank Transfer
+2214,341.0,2025-11-20,Cancelled,Cash on Delivery
+1899,580.0,2022/11/23,Cancelled ,PayPal
+2609,308.0,2022-10-03,Pending,PayPal
+813,416.0,March 09 2022,Shipped,Bank Transfer
+215,113.0,2023-11-14,Pending,PayPal
+1944,399.0,2022-03-02,Delivered,PayPal
+2180,750.0,"Mar 17, 2022",Delivered,PayPal
+315,493.0,2026-06-21,canceled,CC
+2187,135.0,"Aug 29, 2024",Returned,Credit Card
+417,401.0,2024-07-22,Pending,Bank Transfer
+1030,317.0,2023-08-05,Cancelled ,Bank Transfer
+2087,210.0,2025-04-23,Delivered,Credit Card
+2102,1553.0,2023-11-27,SHIPPED,Cash on Delivery
+137,477.0,08-31-2024,shiped,Bank Transfer
+747,186.0,04-11-2025,Cancelled,cash on delivery
+1475,759.0,2022-02-19,Cancelled,Bank Transfer
+1123,299.0,29.09.24,Cancelled,Bank Transfer
+794,434.0,"Oct 12, 2026",Returned,Credit Card
+36,264.0,"Dec 22, 2022",Returned,Bank Transfer
+26,146.0,2025-04-23,Delivered,credit card
+658,770.0,2023-05-21,Pending,COD
+1403,516.0,2023-09-30,Returned,Cash on Delivery
+450,108.0,2026/04/20,Shipped,
+1402,1883.0,2026-06-18,Returned,Cash on Delivery
+1259,578.0,2024-08-21,Shipped,credit card
+2351,177.0,2025-04-18,Returned,Bank Transfer
+752,36.0,2024-12-08, Pending,Bank Transfer
+1271,471.0,2026-02-16,Delivered,Credit Card
+1786,651.0,2022-04-17,delivered,Credit Card
+1450,296.0,2022/04/13,Pending,Credit Card
+2422,92.0,2023-12-30,Cancelled,bank transfer
+1053,710.0,2025-06-12,Cancelled,Card
+2582,302.0,05-31-2023, Pending,credit card
+2438,1799.0,November 10 2025,Delivred,bank transfer
+245,480.0,05.04.22,Cancelled,Cash on Delivery
+2152,857.0,07-16-2022,Returned,Bank Transfer
+277,168.0,11-02-2025,canceled,PayPal
+2442,888.0,May 16 2022,Shipped,Cash on Delivery
+2159,609.0,2023-01-17,Shipped,Credit Card
+589,552.0,2022-07-28,Cancelled,paypal
+2208,348.0,04-10-2022,Cancelled ,PayPal
+971,254.0,23/08/2025,Shipped,bank transfer
+1948,193.0,2025-08-24,Cancelled,Credit Card
+2618,737.0,11/07/2026,Delivered,cash on delivery
+2674,963.0,18/11/2023,Shipped,Credit Card
+2388,,2024-08-23,canceled,Credit Card
+2378,698.0,2026/06/20,Shipped,Cash on Delivery
+1760,842.0,2026-10-31,Returned,Credit Card
+2182,56.0,2026-05-15,Delivered,PayPal
+1324,615.0,September 10 2026,Delivered,paypal
+168,390.0,2022-07-11,Returned,Cash on Delivery
+2273,972.0,20.08.22,canceled,Bank Transfer
+928,110.0,2026-10-29,Pending,Credit Card
+25,177.0,02/04/2026,Cancelled,bank transfer
+807,435.0,2025-09-20,Cancelled,Bank Transfer
+2949,195.0,2025-07-04,Returned,PayPal
+444,870.0,2024-12-22,shiped,cash on delivery
+1780,607.0,2023-12-03,Delivered,PayPal
+151,260.0,25.02.26,Pending,Credit Card
+2846,999.0,2022-03-27,Pending,Cash on Delivery
+2143,1628.0,2024-07-22,shiped,PayPal
+755,531.0,2026-02-27,Pending,Credit Card
+2266,203.0,2022-02-11,Returned,Credit Card
+2430,643.0,2024-07-03,Pending,Credit Card
+1048,511.0,2022-10-01,Delivered,PayPal
+781,602.0,2023-02-14,Cancelled ,-
+901,182.0,2023/09/15,Delivered,Cash on Delivery
+865,140.0,2024-04-11,Returned,Bank Transfer
+1953,580.0,2023-01-25,Pending,cash on delivery
+2341,522.0,2023-08-08,Cancelled,cash on delivery
+1198,367.0,2024/02/26,Cancelled ,PayPal
+101,754.0,"Sep 08, 2025",shiped,Credit Card
+1050,901.0,2025-08-24,SHIPPED,Bank Transfer
+1628,660.0,2026-04-04,Cancelled ,Cash on Delivery
+2444,43.0,"Aug 01, 2025",Delivered,Bank Transfer
+2538,283.0,2022-02-12,Delivered,Cash on Delivery
+1272,558.0,2026/02/14,Delivred,Credit Card
+1759,594.0,2022-10-26,Delivred,bank transfer
+2736,317.0,2024-03-12,Shipped,Cash on Delivery
+1379,883.0,"Jan 01, 2022",Pending,PayPal
+767,46.0,2024-12-28,Cancelled,paypal
+751,188.0,2026-10-07,Returned,Bank Transfer
+963,831.0,2026-03-26,Shipped,Credit Card
+2768,702.0,2022-06-06,Delivred,null
+2291,904.0,December 06 2023,Returned,credit card
+169,138.0,2022/09/10,Shipped,Bank Transfer
+74,958.0,07/11/2023,Delivered,Cash on Delivery
+2608,821.0,02-21-2024,Shipped,Credit Card
+679,847.0,2026-11-23,Pending,PayPal
+1884,207.0,2025-07-17,canceled,Card
+2167,759.0,2023-01-27,Delivered,PayPal
+1139,249.0,2024/04/01,Pending,PayPal
+2569,822.0,2022-10-21,Cancelled,Credit Card
+993,105.0,July 29 2026,Delivered,COD
+2054,587.0,2024-03-05,SHIPPED,Cash on Delivery
+1500,967.0,2023-12-28,Pending,
+2303,341.0,2026-10-08,Pending,Cash on Delivery
+1906,857.0,2024-09-09,Cancelled,credit card
+1094,701.0,2025-10-24,Delivred,PayPal
+1385,122.0,2022-01-28,SHIPPED,Credit Card
+2432,151.0,2022-10-20,Delivered,PayPal
+1739,49.0,November 08 2026,Pending,Credit Card
+2700,201.0,2024-12-15,Returned,Bank Transfer
+1504,513.0,2022-10-21,Pending,PayPal
+2565,810.0,2025/06/27,Pending,credit card
+1632,589.0,2024-02-27,Cancelled,Card
+2103,192.0,15.08.25,Delivered,cash on delivery
+2516,291.0,2023-09-17,Returned,cash on delivery
+267,223.0,13/01/2025,Pending,credit card
+1034,213.0,11-06-2025,Cancelled ,Card
+1830,229.0,2022-11-15,shiped,Credit Card
+2632,297.0,2023-07-09,Delivred,PayPal
+2586,921.0,2024-06-04,Cancelled,Bank Transfer
+1845,241.0,"Oct 24, 2022",Cancelled,Bank Transfer
+2108,138.0,2022/11/12,Pending,Cash on Delivery
+2693,723.0,2024/03/02,Cancelled ,PayPal
+2215,108.0,2024-07-01,Shipped,Credit Card
+145,79.0,2023-09-20,Cancelled ,Bank Transfer
+332,441.0,2024-04-20,Returned,Bank Transfer
+1974,657.0,2024-05-08,Cancelled,PayPal
+248,834.0,2022-04-02,shiped,cash on delivery
+374,987.0,01-09-2022,Cancelled,Credit Card
+381,907.0,2022-08-07,Delivered,credit card
+2548,764.0,2022-12-09,Cancelled,Bank Transfer
+321,410.0,July 22 2023,Shipped,PayPal
+2240,64.0,04-17-2026,Pending,Credit Card
+637,992.0,2024-01-08,Delivered,CC
+2665,901.0,"Dec 05, 2025",Delivered,PayPal
+1588,232.0,2025/08/05,Returned,Cash on Delivery
+1332,271.0,2023-11-11,Cancelled,Credit Card
+2897,839.0,2023/07/28,Cancelled,Cash on Delivery
+2689,11.0,2025-01-21,shiped,Bank Transfer
+2615,442.0,"Oct 06, 2026",Delivered,bank transfer
+2283,,2022-10-15,canceled,Credit Card
+2675,203.0,2024-11-14,Returned,PayPal
+1215,750.0,28/05/2023, Pending,Credit Card
+431,295.0,"Feb 13, 2026",Delivered,PayPal
+1011,700.0,2022-01-11, Pending,paypal
+192,717.0,2023-07-17,Delivered,PayPal
+2707,494.0,May 19 2022,Pending,Cash on Delivery
+1176,650.0,2025-06-26,Cancelled,Cash on Delivery
+436,415.0,2023-11-28,Delivered,Credit Card
+2788,418.0,May 02 2026,SHIPPED,credit card
+1691,147.0,2024-04-21,SHIPPED,Credit Card
+1943,696.0,2024-06-03,Shipped,credit card
+1281,180.0,2025-12-08,Cancelled,CC
+1900,155.0,05/06/2027,Delivered,cash on delivery
+1187,741.0,2024-10-18,Cancelled,Bank Transfer
+1017,458.0,04.06.22,Cancelled,Cash on Delivery
+2233,841.0,31.05.25,Cancelled,Bank Transfer
+688,795.0,2025-11-12,Cancelled,Credit Card
+1566,827.0,May 08 2025,Shipped,bank transfer
+639,395.0,August 29 2025,Pending,Cash on Delivery
+570,223.0,2025/02/27,Cancelled,cash on delivery
+934,314.0,2023-02-26,Returned,Cash on Delivery
+1408,449.0,2025-07-19, Pending,Bank Transfer
+1170,133.0,September 20 2025,Delivered,Cash on Delivery
+1361,638.0,2022-03-15,Pending,CC
+534,232.0,2024-06-15,SHIPPED,Cash on Delivery
+2766,50.0,24/08/2025,Pending,CC
+1823,834.0,2023-12-28,shiped,Cash on Delivery
+2767,984.0,2023-01-03,Delivered,bank transfer
+197,336.0,"Aug 28, 2025",canceled,paypal
+2482,8.0,April 01 2022,Returned,Credit Card
+1803,624.0,2026-05-23,Pending,Bank Transfer
+496,485.0,April 11 2026,Delivered,bank transfer
+2640,807.0,2027-02-08,Delivered,Bank Transfer
+937,133.0,2022-11-10,delivered,Cash on Delivery
+980,505.0,2023-06-03,Pending,N/A
+2429,674.0,24/06/2023,Cancelled,PayPal
+2076,102.0,April 18 2026,Cancelled ,Cash on Delivery
+1302,228.0,2026-05-09,Returned,PayPal
+1814,330.0,2026/11/28,Delivred,Credit Card
+1656,101.0,2022-07-04,Returned,Credit Card
+396,83.0,2026-06-19,Delivered,Bank Transfer
+2369,409.0,2024-04-19,Shipped,Bank Transfer
+1706,193.0,"Jul 16, 2026",Pending,paypal
+148,169.0,2025-11-17,Shipped,PayPal
+798,80.0,11-05-2024,Pending,Bank Transfer
+1751,1725.0,2024-12-02,Delivered,PayPal
+624,487.0,2025-10-10,Cancelled,COD
+2287,1841.0,2026-05-18,Pending,Bank Transfer
+2029,634.0,2023-06-02,Cancelled ,Bank Transfer
+1010,,2024-06-27,Pending,Bank Transfer
+1519,665.0,06-18-2024,delivered,Cash on Delivery
+911,550.0,2026-06-27,Pending,Cash on Delivery
+1623,684.0,2026-06-12,Pending,bank transfer
+896,367.0,January 24 2023,Delivered,Credit Card
+1474,402.0,2025-07-07,canceled,Credit Card
+2877,,25/11/2024,Pending,Cash on Delivery
+1362,352.0,2025-04-16,Returned,Cash on Delivery
+107,17.0,2026-06-13,Cancelled ,Cash on Delivery
+351,763.0,2025-09-25,Returned,Bank Transfer
+1548,423.0,2026-06-23,Delivred,PayPal
+651,503.0,2022-04-20,SHIPPED,Bank Transfer
+390,35.0,2024-01-19,Shipped,Bank Transfer
+1473,688.0,2022-01-15,Returned,PayPal
+1118,28.0,2026-04-01,shiped,Bank Transfer
+555,666.0,2026-11-25, Pending,PayPal
+300,106.0,2025-07-17,Delivered,Cash on Delivery
+171,647.0,2025-03-19,Delivered,Cash on Delivery
+1277,766.0,2026-05-02,Cancelled,Bank Transfer
+2355,585.0,July 26 2024,shiped,Credit Card
+416,70.0,10.08.25,Delivered,COD
+302,880.0,2026-06-10,Cancelled,Bank Transfer
+765,140.0,2023-02-07,Delivered,Cash on Delivery
+429,433.0,2026-05-26,Pending,CC
+187,171.0,2025-09-20,SHIPPED,Cash on Delivery
+1840,485.0,2023-11-02,canceled,paypal
+1915,497.0,2026-04-05,Cancelled,Credit Card
+2318,745.0,"Jan 29, 2023", Pending,Cash on Delivery
+1890,1880.0,02.02.22,Delivered,PayPal
+631,859.0,2024-03-29,Shipped,COD
+951,286.0,05-15-2025,Returned,Credit Card
+163,201.0,09/05/2022,Pending,COD
+414,305.0,November 19 2027,Returned,Bank Transfer
+1074,401.0,2026-01-17,Cancelled ,cash on delivery
+2144,859.0,2026-05-21,Delivered,PayPal
+2147,104.0,2023/05/20,Cancelled ,Credit Card
+2018,830.0,2023-05-13,delivered,PayPal
+1031,933.0,"Jun 13, 2024",Cancelled,Credit Card
+877,802.0,2023-04-21,Cancelled ,CC
+818,264.0,2025-02-18,Delivred,Bank Transfer
+823,979.0,2024-03-10,Delivered,Cash on Delivery
+2256,409.0,10/07/2025,Pending,PayPal
+2735,390.0,2022-02-26, Pending,Credit Card
+873,315.0,2023-04-27,Delivered,CC
+246,387.0,2025-05-21,Delivered,Cash on Delivery
+230,552.0,"May 15, 2026",Shipped,Credit Card
+907,320.0,"Nov 22, 2025",SHIPPED,Credit Card
+2057,60.0,September 25 2024,Delivered,PayPal
+897,170.0,2022-08-07,Delivered,PayPal
+2236,903.0,2024-03-28, Pending,Bank Transfer
+2940,110.0,2026-07-27,Shipped,Credit Card
+1754,587.0,2024-08-06,Returned,COD
+2982,677.0,May 25 2024,Cancelled,Bank Transfer
+2154,293.0,2026-04-22,Cancelled,PayPal
+792,873.0,"Dec 29, 2023", Pending,Bank Transfer
+2238,231.0,12/02/2025,Shipped,credit card
+1911,882.0,"Jun 10, 2026",shiped,paypal
+1328,211.0,2024-04-02,Delivered,Credit Card
+2309,865.0,03/06/2022,Returned,PayPal
+2193,833.0,2022/03/21,Returned,Credit Card
+1652,697.0,2023-11-15,Shipped,Cash on Delivery
+699,379.0,2026-09-15,Delivered,cash on delivery
+2491,103.0,2025-01-14,shiped,PayPal
+891,659.0,2026-09-11,Shipped,PayPal
+2643,100.0,2022-06-01,Delivered,credit card
+1718,95.0,2025-02-06,Pending,cash on delivery
+2580,37.0,2025-12-17,Delivered,Cash on Delivery
+895,52.0,2026-06-19,Delivered,paypal
+1152,583.0,08.11.25,Returned,cash on delivery
+1447,394.0,08-29-2023,shiped,PayPal
+58,653.0,2024/04/30,Delivered,Bank Transfer
+1980,277.0,2024-12-02,Cancelled,Credit Card
+1923,547.0,2023-03-23,Pending,cash on delivery
+1058,821.0,2022-06-04,Cancelled,cash on delivery
+2331,667.0,2025-04-10,Shipped,Bank Transfer
+2411,954.0,2024-08-01,Delivered,Credit Card
+2292,486.0,2022-08-09,Returned,Credit Card
+93,637.0,2025-04-17,Returned,Cash on Delivery
+1235,576.0,April 03 2025,Pending,Bank Transfer
+2386,181.0,03-10-2025,Returned,PayPal
+1014,277.0,2023-10-26,Cancelled,COD
+1701,688.0,2023-12-02,SHIPPED,Credit Card
+948,810.0,2026/01/23,Delivered,Bank Transfer
+1794,370.0,2026-02-13,Cancelled ,Cash on Delivery
+1110,386.0,09-23-2026,Pending,PayPal
+191,366.0,"Jun 16, 2022",Pending,Cash on Delivery
+2088,714.0,30/03/2025,Shipped,Cash on Delivery
+1532,11.0,November 14 2022,Shipped,Credit Card
+1997,137.0,2022-01-30, Pending,PayPal
+2683,745.0,16.04.25,Pending,COD
+1955,809.0,11.02.25,Delivered,Bank Transfer
+2813,792.0,November 08 2023,Returned,Bank Transfer
+724,953.0,2022-09-25,canceled,COD
+2112,56.0,2023-12-23,Shipped,COD
+2282,199.0,2026-05-25,SHIPPED,Bank Transfer
+677,104.0,2022-06-21,SHIPPED,CC
+106,551.0,2025-03-10,Returned,Cash on Delivery
+2802,206.0,07-25-2022,Returned,Bank Transfer
+394,136.0,2026-09-17,Cancelled,Cash on Delivery
+1964,452.0,"Feb 12, 2022",Cancelled,Credit Card
+903,407.0,04-05-2025,Shipped,credit card
+2302,834.0,October 16 2024,Shipped,paypal
+1433,481.0,2023-11-17,Delivered,Cash on Delivery
+2471,614.0,"Apr 05, 2025", Pending,Credit Card
+775,644.0,2024-04-08,Cancelled,N/A
+1233,419.0,2024/06/21,Shipped,Bank Transfer
+859,264.0,2022-03-30,Pending,PayPal
+1429,17.0,17/03/2024,Delivered,Credit Card
+2030,431.0,2022-05-16,Pending,cash on delivery
+2128,831.0,2024-11-23,Pending,Credit Card
+990,767.0,2025-12-27,Delivered,bank transfer
+498,889.0,2023-10-21,Pending,Card
+3000,192.0,2022-09-23,Pending,PayPal
+1608,294.0,01-30-2024,Cancelled,cash on delivery
+2136,649.0,2022-10-18,Cancelled,CC
+1990,924.0,2023-04-09,Delivered,CC
+65,867.0,April 12 2025,Cancelled,Bank Transfer
+2654,287.0,15/05/2026,Shipped,Bank Transfer
+1815,853.0,2025-03-31,Cancelled,Card
+275,189.0,2026-07-13,Delivered,COD
+726,235.0,21.10.23,Delivred,credit card
+1680,571.0,"Mar 05, 2022",Delivered,Cash on Delivery
+2597,311.0,07-23-2025,Returned,Credit Card
+1150,331.0,2025-06-27,Returned,PayPal
+2202,364.0,01-01-2023,Cancelled,bank transfer
+2662,942.0,2023-02-10,Delivered,N/A
+1364,682.0,2024-01-20,Cancelled,PayPal
+411,609.0,2026-05-20,Shipped,Bank Transfer
+831,523.0,"May 28, 2023",SHIPPED,Credit Card
+913,995.0,2026-12-01,Delivered,bank transfer
+2566,505.0,2022-01-30,Cancelled ,
+2093,836.0,2024-06-09,Returned,-
+391,122.0,06.09.22,Returned,Cash on Delivery
+2269,999.0,February 04 2025,Cancelled,Credit Card
+2189,198.0,2022-03-15,Pending,cash on delivery
+1374,972.0,2023-11-30,Cancelled,Credit Card
+2406,486.0,2023-09-04,Shipped,Bank Transfer
+723,735.0,2022-05-21,Delivred,Credit Card
+262,459.0,2023-06-15,Cancelled,Bank Transfer
+899,369.0,2022/01/26,Delivered,Bank Transfer
+2244,458.0,"Nov 13, 2023",Cancelled ,Bank Transfer
+2164,471.0,2023-12-23,Shipped,paypal
+719,16.0,06-17-2022,Returned,PayPal
+2441,845.0,2023-02-05,Returned,PayPal
+2068,8.0,2022-08-02,Pending,Bank Transfer
+2407,689.0,2023-04-07,Cancelled ,Credit Card
+2932,452.0,2024-04-14,Delivered,Credit Card
+936,98.0,2022-02-08,Pending,Credit Card
+2803,166.0,2022-01-14,Pending,bank transfer
+421,652.0,2026-01-06,Returned,
+2198,875.0,2024-06-14,Delivered,Cash on Delivery
+10,911.0,08-02-2025,Shipped,Credit Card
+1938,159.0,09-27-2023,Pending,-
+1120,773.0,06-25-2024,canceled,COD
+2985,459.0,28.09.24,shiped,CC
+535,273.0,2023-12-12,Pending,PayPal
+549,858.0,October 30 2023,Cancelled,Card
+1585,504.0,30/09/2024,Pending,Credit Card
+299,579.0,2022-01-08,Cancelled,Cash on Delivery
+2171,106.0,2026-03-08,Pending,Cash on Delivery
+1386,378.0,2026-07-29,Cancelled,PayPal
+2758,1748.0,"Nov 03, 2024",Returned,Bank Transfer
+2918,430.0,2022-02-09,delivered,Card
+2818,572.0,"Sep 24, 2025",Pending,Bank Transfer
+1676,907.0,2022-07-20,Cancelled,Card
+1392,19.0,2024-03-02,Shipped,Cash on Delivery
+89,854.0,2026-02-24,Pending,Bank Transfer
+1644,751.0,2025-10-02,Cancelled,Card
+98,63.0,"May 19, 2023",Delivered,paypal
+2100,674.0,2023-10-22,Returned,cash on delivery
+2397,597.0,2025-01-05,Delivered,Cash on Delivery
+510,429.0,2023-12-10,Shipped,Card
+2260,996.0,2023/06/30,Cancelled,Cash on Delivery
+704,984.0,04-16-2023,Cancelled ,Credit Card
+1970,822.0,2022-09-05,Returned,CC
+2795,,2023-01-03, Pending,Credit Card
+1046,264.0,2023-02-02,Shipped,credit card
+1507,754.0,2022-12-22,shiped,Credit Card
+940,508.0,23/01/2026, Pending,credit card
+1430,58.0,2024-08-04,Delivered,Credit Card
+1809,2.0,2022-01-03,Cancelled,PayPal
+1912,903.0,30.10.26,Delivered,Cash on Delivery
+2998,429.0,2026-01-29,Cancelled,PayPal
+608,807.0,07-25-2026,Returned,PayPal
+2942,990.0,2023/02/05,delivered,Cash on Delivery
+2527,578.0,2025-03-30,delivered,PayPal
+2540,320.0,2026-05-14,Returned,Card
+2890,945.0,15/04/2022,Pending,Credit Card
+1071,914.0,2024/07/03,SHIPPED,Credit Card
+2413,530.0,2022-08-16,Cancelled,credit card
+297,740.0,2024-06-04,Shipped,CC
+50,527.0,2027/11/30,Delivered,Cash on Delivery
+1512,281.0,2024-12-12,Cancelled,COD
+225,845.0,February 09 2022,shiped,credit card
+1775,538.0,2024-10-18,Delivered,Card
+1244,645.0,2023-12-13,Pending,Cash on Delivery
+1922,483.0,11-24-2022,Shipped,Cash on Delivery
+851,622.0,2023-08-06,Delivred,N/A
+1786,651.0,2022-04-17,delivered,Credit Card
+2696,757.0,2024/06/27,Delivred,Cash on Delivery
+1226,528.0,2022-01-21,Delivered,PayPal
+563,515.0,August 26 2024,Shipped,Bank Transfer
+2671,577.0,February 05 2024,Returned,Credit Card
+2853,809.0,02-01-2024,Returned,Credit Card
+605,700.0,2022/04/19,Delivered,bank transfer
+443,340.0,October 20 2022,Delivred,paypal
+2473,626.0,2024-01-02,shiped,COD
+1599,688.0,"Jun 30, 2023",Delivered,Bank Transfer
+1025,795.0,2027-10-08,Pending,Cash on Delivery
+2588,613.0,2025-07-29,Cancelled,paypal
+2816,993.0,2026-03-30,Pending,paypal
+2811,869.0,17.09.23,canceled,PayPal
+2917,739.0,2025-08-05,Returned,PayPal
+2738,855.0,2024-01-09,Cancelled,Cash on Delivery
+188,1891.0,"Aug 15, 2022",Delivred,PayPal
+407,617.0,2025-04-09,Shipped,PayPal
+1173,428.0,01-13-2024,Pending,PayPal
+2800,306.0,2022-12-25,Pending,Credit Card
+2028,186.0,2023-02-06,Cancelled ,Credit Card
+462,322.0,2025/12/26,Pending,Credit Card
+671,322.0,2022/01/01,Cancelled,
+2704,612.0,"Sep 27, 2025",shiped,PayPal
+2834,655.0,2022-10-13,Returned,Cash on Delivery
+1958,16.0,2026-05-10,Delivered,Cash on Delivery
+715,485.0,2024-02-15,Cancelled,bank transfer
+1351,357.0,2022-05-28,delivered,PayPal
+425,634.0,2025-01-06,SHIPPED,N/A
+2092,538.0,2024/07/21,Pending,Cash on Delivery
+2710,114.0,2026-08-15,canceled,Bank Transfer
+636,202.0,2025-07-18,Returned,COD
+529,945.0,2024/12/13,Returned,Bank Transfer
+2267,426.0,January 11 2026,Cancelled,Bank Transfer
+1766,459.0,2024-12-25,Delivered,Credit Card
+2869,109.0,2022-12-16,Delivered,Cash on Delivery
+2227,361.0,2025-05-27,canceled,COD
+2021,73.0,2025-02-25,Returned,Card
+2904,977.0,2024-08-30,Pending,COD
+1499,887.0,2024-05-13,Cancelled,Cash on Delivery
+610,484.0,2022-06-19,Delivered,Bank Transfer
+486,159.0,05-06-2022,Delivered,Bank Transfer
+1479,,2025-02-19,shiped,Credit Card
+1086,755.0,2023/06/09,SHIPPED,PayPal
+2130,129.0,2024-04-23,SHIPPED,cash on delivery
+1705,407.0,2026-03-09,shiped,Bank Transfer
+325,356.0,05-29-2022,Delivered,Credit Card
+20,876.0,2024-10-09,Returned,-
+2503,528.0,2026-05-13,Pending,Credit Card
+839,42.0,01-23-2022,canceled,PayPal
+2022,709.0,02.09.26, Pending,Bank Transfer
+2807,987.0,05-10-2025,Pending,Bank Transfer
+1674,196.0,2024-07-12,Shipped,credit card
+1341,265.0,2025-12-27,Pending,Card
+2083,952.0,01-31-2025,Delivered,Credit Card
+2857,267.0,11/02/2024,Shipped,Bank Transfer
+1791,308.0,2023-07-03,Shipped,PayPal
+1613,809.0,2024-04-28,Pending,COD
+2953,704.0,2025-04-01,Returned,Credit Card
+1523,74.0,2023-07-20,Delivred,Credit Card
+801,896.0,"Jan 16, 2024",Cancelled,PayPal
+1580,914.0,2022-02-23,Delivered,Cash on Delivery
+97,667.0,2022-12-16,canceled,Cash on Delivery
+2495,28.0,2026-04-12,Cancelled,PayPal
+475,214.0,2025-06-06,Shipped,Bank Transfer
+1789,637.0,2026/03/01,Cancelled,PayPal
+367,993.0,21/06/2023,Delivered,Credit Card
+1898,940.0,"Jul 20, 2026",Cancelled ,Card
+1722,417.0,2022-10-25,Returned,CC
+1910,253.0,2025-10-09,Returned,Card
+2555,28.0,2024-11-14,Pending,Cash on Delivery
+761,538.0,07-21-2023,Delivered,PayPal
+919,471.0,2024-05-23,Delivered,bank transfer
+1426,744.0,October 21 2025,Pending,Cash on Delivery
+2808,335.0,2024-03-22,Shipped,Cash on Delivery
+393,679.0,2025-08-15,Shipped,Cash on Delivery
+1770,383.0,2026-12-02,Returned,Bank Transfer
+507,883.0,2024-12-30,Returned,PayPal
+435,858.0,2024-07-22, Pending,PayPal
+2697,260.0,October 16 2027,Delivered,Credit Card
+2991,917.0,"Oct 18, 2023",Delivered,Bank Transfer
+2048,798.0,17.09.24,Delivred,Credit Card
+1832,52.0,"Aug 21, 2026",Delivered,Bank Transfer
+1586,,2025-05-01,Cancelled ,Credit Card
+578,10.0,2025-04-02,Delivered,Cash on Delivery
+133,888.0,03.08.24,Cancelled,COD
+2997,485.0,2022-06-11,Shipped,Bank Transfer
+1589,688.0,2024-09-27,Shipped,Credit Card
+2499,485.0,12-02-2026,SHIPPED,credit card
+32,694.0,August 23 2023,Delivered,Credit Card
+2170,962.0,04-03-2027,Pending,PayPal
+1376,77.0,2023-08-19,Pending,credit card
+1327,345.0,2024-07-12,Delivered,N/A
+1113,191.0,09-25-2026,Returned,Card
+1350,645.0,2026-01-13,Shipped,-
+256,637.0,2022-01-09,Pending,Bank Transfer
+893,638.0,"Dec 14, 2022",shiped,Bank Transfer
+2408,390.0,10.07.26,Pending,Cash on Delivery
+52,569.0,"Mar 13, 2023",Shipped,Bank Transfer
+876,79.0,"Feb 10, 2025",Returned,Card
+939,622.0,November 01 2026,delivered,bank transfer
+2821,27.0,2022-06-21,Pending,Bank Transfer
+1127,770.0,08-20-2026,Returned,paypal
+1220,224.0,24.09.23,Cancelled,Card
+2728,722.0,2025-08-20,delivered,Cash on Delivery
+2854,123.0,2025-07-07,Cancelled,Cash on Delivery
+125,177.0,2026-11-27,Cancelled,Cash on Delivery
+2453,649.0,04/06/2022,Delivered,PayPal
+2779,836.0,2026-10-30,Shipped,PayPal
+2880,953.0,2024-07-13,Shipped,credit card
+1072,942.0,2025-05-14,Shipped,PayPal
+2774,807.0,02-28-2024,delivered,Credit Card
+2636,60.0,2026-11-10,Cancelled,Bank Transfer
+2656,809.0,"Sep 08, 2024", Pending,Cash on Delivery
+434,857.0,2023-11-10,Shipped,Credit Card
+675,449.0,2024-06-05,Returned,cash on delivery
+2409,655.0,07.12.22,Shipped,null
+1100,406.0,2026-07-25,Returned,Cash on Delivery
+2515,696.0,"Sep 10, 2026",Pending,PayPal
+2348,508.0,"Aug 07, 2023",Pending,Bank Transfer
+1609,710.0,04.09.23, Pending,PayPal
+2542,49.0,2022-08-08,Shipped,Bank Transfer
+2576,531.0,2026-09-23,canceled,Credit Card
